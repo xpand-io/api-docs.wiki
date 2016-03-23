@@ -74,6 +74,7 @@ Assign an offer to a user
 | hiring_manager_email
 | talent_analyst_email
 | recruiter_email
+| location_workday_id
 
 **Notes**
 * An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
