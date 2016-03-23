@@ -1,5 +1,3 @@
-# API Documentation
-
 ## Authorization
 
 via HTTP header
