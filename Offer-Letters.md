@@ -1,0 +1,108 @@
+### GET /api/v1/user/:id/offer_letters
+
+Get offer letters for a user
+
+**Sample response**
+```
+{
+  "data": [
+    {
+      "id": "56d0d9807661670f29080000",
+      "type": "offer_letters",
+      "attributes": {
+        "job_title": "Steamboat Captain",
+        "base_salary": "45000",
+        "currency": "USD",
+        "relocation": false
+      }
+    }, {
+      "id": "56d0d9807661670f29080001",
+      "type": "offer_letters",
+      "attributes": {
+        "job_title": "Rodeo Clown",
+        "base_salary": "45000",
+        "currency": "USD",
+        "relocation: true
+      }
+    }  
+  ]
+}
+```
+
+***
+
+### GET /api/v1/offer_letters/:id
+
+Get details for a single offer letter
+
+**Sample response**
+```
+{
+  "data": {
+    "id": "56d0d9807661670f29080000",
+    "type": "offer_letters",
+    "attributes": {
+      "job_title": "Steamboat Captain",
+      "base_salary": "45000",
+      "currency": "USD"
+    }
+  }
+}
+```
+
+***
+
+### POST /api/v1/user/:id/offer_letters
+
+Assign an offer to a user
+
+**Parameters for offer letter object**
+
+| Name                      | Required | Default | Notes |
+| ----                      |   :--:   | ------- | ----- |
+| job_title                 | required
+| base_salary               | required |         | integer 
+| currency                  | required |         | ISO 4217 currency code (USD, CNY, etc)
+| relocation                |          | false   | true or false
+| relocation_flex_allowance |          |         | integer
+| relocation_program        |          |         | probably there is some set of acceptable values?
+| work_from_home            |          | false   | true or false
+| immigration               |          | false   | true or false
+| start_date                |          |         | format: YYYY-MM-DD
+| end_date                  |          |         | format: YYYY-MM-DD
+| rsu                       |          |         | integer
+| hiring_manager_email
+| talent_analyst_email
+| recruiter_email
+
+**Notes**
+* An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
+* Attempting to create a new offer for a user if they already have one with status `pending`, `pending_approval`, or `accepted` will throw an error
+* The new offer letter will have a status of `pending_approval`
+
+***
+
+### PATCH /api/v1/offer_letters/:id
+
+Update an offer letter
+
+**Parameters for offer letter object**
+
+Parameters are same as for creating an offer letter (`POST /user/:id/offer_letters`) with one addition
+
+| Name                      | Required | Default | Notes |
+| ----                      |   :--:   | ------- | ----- |
+| status                    |          |         | pending, pending_approval, accepted, declined, admin_rejected |
+
+
+**Notes**
+* Attempting to set an offer to pending or pending_admin status will return an error if the user already has a pending or pending_admin offer.
+
+***
+
+### DELETE /api/v1/offer_letters/:id
+
+Invalidate an offer letter
+
+**Notes** 
+* This does not delete the offer letter, but marks it as rejected. It will still show up in requests for GET /user/:id/offer_letters
