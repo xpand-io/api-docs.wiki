@@ -1,0 +1,118 @@
+### GET /api/v1/user/:id
+
+Get details for a single user
+
+**Sample response**
+```
+{
+  "data": {
+    "id": "56d0d9807661670f29080000",
+    "type": "users",
+    "attributes": {
+      "first_name": "Joe",
+      "last_name": "User",
+      "email": "joe.user@domain.com",
+      "start_date": "2012-03-20"
+    }
+  }
+}
+```
+
+**Sample cURL request**
+
+`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/55c6463369702d2181950000"`
+
+---
+### POST /api/v1/users
+
+Create a new user
+
+**Parameters for user object**
+
+| Name       | Required | Notes |
+| ----       |   :--:   | ----- |
+| first_name | required |
+| last_name  | required |
+| email      | required |
+| start_date | required | format: YYYY-MM-DD |
+| phone      |
+
+**Sample Input**
+```
+{
+  "data": {
+    "attributes": {
+      "first_name": "Joe",
+      "last_name": "User",
+      "email": "joe.user@domain.com",
+      "start_date": "2012-03-20"
+    }
+  }
+}
+```
+
+**Sample Response**
+```
+{
+  "data": {
+    "id": "56d0d9807661670f29080000",
+    "type": "users",
+    "attributes": {
+      "first_name": "Joe",
+      "last_name": "User",
+      "email": "joe.user@domain.com",
+      "start_date": "2012-03-20"
+    }
+  }
+}
+```
+
+**Sample cURL request**
+
+`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X POST -d '{"data": { "attributes": {"first_name": "Joe", "last_name": "User", "email": "joe.user@domain.com", "start_date": "2012-03-20"}}}' "https://subdomain.xpand.io/api/v1/users"`
+
+---
+### PATCH /api/v1/users/:id
+
+Update a user
+
+**Parameters for user object**
+
+| Name       | Required | Notes |
+| ----       |   :--:   | ----- |
+| first_name | optional ||
+| last_name  | optional ||
+| email      | optional ||
+| start_date | optional | format: YYYY-MM-DD |
+
+**Sample Input**
+```
+{
+  "data": {
+    "attributes": {
+      "first_name": "Updated Joe",
+      "last_name": "Updated User",
+    }
+  }
+}
+```
+
+**Sample response**
+```
+{
+  "data": {
+    "id": "56d0d9807661670f29080000",
+    "type": "users",
+    "attributes": {
+      "first_name": "Updated Joe",
+      "last_name": "Updated User",
+      "email": "joe.user@domain.com",
+      "start_date": "2012-03-20"
+    }
+  }
+}
+```
+
+**Sample cURL request**
+
+`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X PATCH -d '{"data": {"attributes": {"first_name": "Updated Joe", "last_name": "Updated User"}}}' "https://subdomain.xpand.io/api/v1/users/56d0b74f69702d62f4000000"`
