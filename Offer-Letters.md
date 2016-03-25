@@ -1,4 +1,4 @@
-### GET /api/v1/user/:id/offer_letters
+### GET /api/v1/users/:id/offer_letters
 
 Get offer letters for a user
 
@@ -52,7 +52,7 @@ Get details for a single offer letter
 
 ***
 
-### POST /api/v1/user/:id/offer_letters
+### POST /api/v1/users/:id/offer_letters
 
 Assign an offer to a user
 
