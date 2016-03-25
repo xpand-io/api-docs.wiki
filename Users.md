@@ -1,4 +1,4 @@
-### GET /api/v1/user/:id
+### GET /api/v1/users/:id
 
 Get details for a single user
 
