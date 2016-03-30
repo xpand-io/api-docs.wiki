@@ -29,14 +29,15 @@ Create a new user
 
 **Parameters for user object**
 
-| Name        | Required | Notes |
-| ----        |   :--:   | ----- |
-| first_name  | required |
-| last_name   | required |
-| email       | required |
-| start_date  | required | format: YYYY-MM-DD |
-| phone       |
-| family_size |          | default: 1
+| Name         | Required | Notes |
+| ----         |   :--:   | ----- |
+| first_name   | required |
+| last_name    | required |
+| email        | required |
+| start_date   | required | format: YYYY-MM-DD |
+| phone        |
+| home_address |
+| family_size  |          | default: 1
 
 **Sample Input**
 ```
@@ -46,7 +47,8 @@ Create a new user
       "first_name": "Joe",
       "last_name": "User",
       "email": "joe.user@domain.com",
-      "start_date": "2012-03-20"
+      "start_date": "2012-03-20",
+      "home_address": "123 Main Street, Townsville PA 19103"
     }
   }
 }
@@ -62,7 +64,8 @@ Create a new user
       "first_name": "Joe",
       "last_name": "User",
       "email": "joe.user@domain.com",
-      "start_date": "2012-03-20"
+      "start_date": "2012-03-20",
+      "home_address": "123 Main Street, Townsville PA 19103"
     }
   }
 }
