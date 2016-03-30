@@ -78,11 +78,11 @@ Assign an offer to a user
 | start_date                |          |         | format: YYYY-MM-DD
 | end_date                  |          |         | format: YYYY-MM-DD
 | induction_date            |          |         | format: YYYY-MM-DD
-| induction_location_id     |          |         | { "hirein" : "[HIREIN ID]" }
+| induction_location_id     |          |         | `{ "hirein" : "[HIREIN ID]" }`
 | hiring_manager_email
 | talent_analyst_email
 | recruiter_email
-| office_location_id        |          |         | { "hirein" : "[HIREIN ID]" }
+| office_location_id        |          |         | `{ "hirein" : "[HIREIN ID]" }`
 
 **Notes**
 * An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
