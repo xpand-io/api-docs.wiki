@@ -112,4 +112,4 @@ Parameters are same as for creating an offer letter (`POST /user/:id/offer_lette
 Invalidate an offer letter
 
 **Notes** 
-* This does not delete the offer letter, but marks it as rejected. It will still show up in requests for GET /user/:id/offer_letters
+* This does not delete the offer letter, but marks it as rejected. It will still show up in requests for `GET /user/:id/offer_letters`
