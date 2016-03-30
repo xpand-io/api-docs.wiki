@@ -35,9 +35,11 @@ Get offer letters for a user
 
 Get details for one or more offer letters
 
-To retrieve multiple offers, pass ids as comma separated list, for example: `GET /offer_letters/56d0d9807661670f29080000,56fad16469702d63ce000000`
+To retrieve multiple offers, pass ids as comma separated list, for example:
 
-**Sample response**
+`GET /offer_letters/56d0d9807661670f29080000,56fad16469702d63ce000000`
+
+**Sample response (single)**
 ```
 {
   "data": {
@@ -49,6 +51,33 @@ To retrieve multiple offers, pass ids as comma separated list, for example: `GET
       "currency": "USD"
     }
   }
+}
+```
+
+**Sample response (multiple)**
+```
+{
+  "data": [
+    {
+      "id": "56d0d9807661670f29080000",
+      "type": "offer_letters",
+      "attributes": {
+        "job_title": "Steamboat Captain",
+        "base_salary": "45000",
+        "currency": "USD",
+        "relocation": false
+      }
+    }, {
+      "id": "56d0d9807661670f29080001",
+      "type": "offer_letters",
+      "attributes": {
+        "job_title": "Rodeo Clown",
+        "base_salary": "45000",
+        "currency": "USD",
+        "relocation: true
+      }
+    }  
+  ]
 }
 ```
 
