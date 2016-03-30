@@ -31,9 +31,11 @@ Get offer letters for a user
 
 ***
 
-### GET /api/v1/offer_letters/:id
+### GET /api/v1/offer_letters/:id(s)
 
-Get details for a single offer letter
+Get details for one or more offer letters
+
+To retrieve multiple offers, pass ids as comma separated list, for example: `GET /offer_letters/56d0d9807661670f29080000,56fad16469702d63ce000000`
 
 **Sample response**
 ```
