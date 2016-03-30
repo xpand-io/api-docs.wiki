@@ -29,13 +29,14 @@ Create a new user
 
 **Parameters for user object**
 
-| Name       | Required | Notes |
-| ----       |   :--:   | ----- |
-| first_name | required |
-| last_name  | required |
-| email      | required |
-| start_date | required | format: YYYY-MM-DD |
-| phone      |
+| Name        | Required | Notes |
+| ----        |   :--:   | ----- |
+| first_name  | required |
+| last_name   | required |
+| email       | required |
+| start_date  | required | format: YYYY-MM-DD |
+| phone       |
+| family_size |          | default: 1
 
 **Sample Input**
 ```
