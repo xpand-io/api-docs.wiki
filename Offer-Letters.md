@@ -80,7 +80,8 @@ Assign an offer to a user
 | induction_date            |          |         | format: YYYY-MM-DD
 | induction_location_id     |          |         | `{ "hirein" : "[HIREIN ID]" }`
 | hiring_manager_email
-| talent_analyst_email
+| ta_team_manager_email
+| ta_local_leader_email
 | recruiter_email
 | office_location_id        |          |         | `{ "hirein" : "[HIREIN ID]" }`
 | hire_type
