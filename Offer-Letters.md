@@ -77,6 +77,8 @@ Assign an offer to a user
 | immigration               |          | false   | true or false
 | start_date                |          |         | format: YYYY-MM-DD
 | end_date                  |          |         | format: YYYY-MM-DD
+| induction_date            |          |         | format: YYYY-MM-DD
+| induction_location_id     |          |         | { "hirein" : "[HIREIN ID]" }
 | hiring_manager_email
 | talent_analyst_email
 | recruiter_email
