@@ -83,6 +83,16 @@ Assign an offer to a user
 | talent_analyst_email
 | recruiter_email
 | office_location_id        |          |         | `{ "hirein" : "[HIREIN ID]" }`
+| hire_type
+| is_temp_conversion        |          |         | true or false
+| application_id
+| requisition_id
+| candidate_id
+| cost_center_id
+| time_type                 |          | full-time | "full-time" or "part-time"
+| employee_type
+| job_code
+| job_level
 
 **Notes**
 * An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
