@@ -78,12 +78,12 @@ Assign an offer to a user
 | start_date                |          |         | format: YYYY-MM-DD
 | end_date                  |          |         | format: YYYY-MM-DD
 | induction_date            |          |         | format: YYYY-MM-DD
-| induction_location_id     |          |         | `{ "hirein" : "[HIREIN ID]" }`
+| induction_location_id     |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | hiring_manager_email
 | ta_team_manager_email
 | ta_local_leader_email
 | recruiter_email
-| office_location_id        |          |         | `{ "hirein" : "[HIREIN ID]" }`
+| office_location_id        |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | hire_type
 | is_temp_conversion        |          |         | true or false
 | application_id
