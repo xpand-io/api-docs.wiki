@@ -61,8 +61,15 @@ Assign an offer to a user
 | Name                      | Required | Default | Notes |
 | ----                      |   :--:   | ------- | ----- |
 | job_title                 | required
-| base_salary               | required |         | integer 
 | currency                  | required |         | ISO 4217 currency code (USD, CNY, etc)
+| base_salary               | required |         | integer 
+| target_salary             |          |         | integer
+| max_salary                |          |         | integer
+| rsu                       |          |         | integer
+| annual_bonus_percent      |          |         | integer
+| signing_bonus_amount      |          |         | integer
+| commission_amount         |          |         | integer
+| car_allowance             |          |         | integer
 | relocation                |          | false   | true or false
 | relocation_flex_allowance |          |         | integer
 | relocation_program        |          |         | probably there is some set of acceptable values?
@@ -70,7 +77,6 @@ Assign an offer to a user
 | immigration               |          | false   | true or false
 | start_date                |          |         | format: YYYY-MM-DD
 | end_date                  |          |         | format: YYYY-MM-DD
-| rsu                       |          |         | integer
 | hiring_manager_email
 | talent_analyst_email
 | recruiter_email
