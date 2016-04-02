@@ -20,7 +20,7 @@ Get details for a single user
 
 **Sample cURL request**
 
-`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/55c6463369702d2181950000"`
+`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/55c6463369702d2181950000"`
 
 ---
 ### POST /api/v1/users
@@ -73,7 +73,7 @@ Create a new user
 
 **Sample cURL request**
 
-`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X POST -d '{"data": { "attributes": {"first_name": "Joe", "last_name": "User", "email": "joe.user@domain.com", "start_date": "2012-03-20"}}}' "https://subdomain.xpand.io/api/v1/users"`
+`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X POST -d '{"data": { "attributes": {"first_name": "Joe", "last_name": "User", "email": "joe.user@domain.com", "start_date": "2012-03-20"}}}' "https://subdomain.xpand.io/api/v1/users"`
 
 ---
 ### PATCH /api/v1/users/:id
@@ -119,4 +119,4 @@ Update a user
 
 **Sample cURL request**
 
-`curl -H "Authorization: Token YOUR_API_KEY" --header "Content-Type: application/json" -X PATCH -d '{"data": {"attributes": {"first_name": "Updated Joe", "last_name": "Updated User"}}}' "https://subdomain.xpand.io/api/v1/users/56d0b74f69702d62f4000000"`
+`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X PATCH -d '{"data": {"attributes": {"first_name": "Updated Joe", "last_name": "Updated User"}}}' "https://subdomain.xpand.io/api/v1/users/56d0b74f69702d62f4000000"`
