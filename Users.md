@@ -1,3 +1,40 @@
+### GET /api/v1/users?ids=:ids
+
+Get details for a multiple users
+
+**Parameters**
+
+| Name         | Required | Notes |
+| ----         |   :--:   | ----- |
+| ids          | required | comma-separated list of user ids
+
+**Sample response**
+```
+{
+  "data": [
+    {
+      "id": "56d0d9807661670f29080000",
+      "type": "users",
+      "attributes": {
+        "first_name": "Joe",
+        "last_name": "User",
+        "email": "joe.user@domain.com",
+        "start_date": "2012-03-20"
+      }
+    }, {
+      "id": "56d0d9807661670f29080001",
+      "type": "users",
+      "attributes": {
+        "first_name": "Jen",
+        "last_name": "User",
+        "email": "jen.user@domain.com",
+        "start_date": "2012-03-23"
+      }
+    }
+  }
+}
+```
+
 ### GET /api/v1/users/:id
 
 Get details for a single user
