@@ -14,6 +14,14 @@ Get offer letters for a user
         "base_salary": "45000",
         "currency": "USD",
         "relocation": false
+      },
+      "relationships": {
+        "user": {
+          "data": {
+            "id": "571a69f669702d445f000000",
+            "type": "users"
+          }
+        }
       }
     }, {
       "id": "56d0d9807661670f29080001",
@@ -23,6 +31,14 @@ Get offer letters for a user
         "base_salary": "45000",
         "currency": "USD",
         "relocation: true
+      },
+      "relationships": {
+        "user": {
+          "data": {
+            "id": "571a69f669702d445f000000",
+            "type": "users"
+          }
+        }
       }
     }  
   ]
@@ -49,7 +65,15 @@ To retrieve multiple offers, pass ids as comma separated list, for example:
       "job_title": "Steamboat Captain",
       "base_salary": "45000",
       "currency": "USD"
-    }
+    },
+      "relationships": {
+        "user": {
+          "data": {
+            "id": "571a69f669702d445f000000",
+            "type": "users"
+          }
+        }
+      }
   }
 }
 ```
@@ -66,6 +90,14 @@ To retrieve multiple offers, pass ids as comma separated list, for example:
         "base_salary": "45000",
         "currency": "USD",
         "relocation": false
+      },
+      "relationships": {
+        "user": {
+          "data": {
+            "id": "571a69f669702d445f000000",
+            "type": "users"
+          }
+        }
       }
     }, {
       "id": "56d0d9807661670f29080001",
@@ -75,6 +107,14 @@ To retrieve multiple offers, pass ids as comma separated list, for example:
         "base_salary": "45000",
         "currency": "USD",
         "relocation: true
+      },
+      "relationships": {
+        "user": {
+          "data": {
+            "id": "571a69f669702d445f000000",
+            "type": "users"
+          }
+        }
       }
     }  
   ]
