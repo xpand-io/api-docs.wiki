@@ -186,7 +186,7 @@ Parameters are same as for creating an offer letter (`POST /user/:id/offer_lette
 
 
 **Notes**
-* Attempting to set an offer to pending or pending_admin status will return an error if the user already has a `pending` or `pending_admin` offer.
+* Attempting to set an offer to `pending` status will return an error if the user already has an offer with the `pending` status.
 
 ***
 
