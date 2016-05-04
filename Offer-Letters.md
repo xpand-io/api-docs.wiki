@@ -168,7 +168,6 @@ Assign an offer to a user
 
 **Notes**
 * An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
-* Attempting to create a new offer for a user if they already have one with status `pending`, `pending_approval`, or `accepted` will throw an error
 * The new offer letter will have a status of `pending_approval`
 
 ***
