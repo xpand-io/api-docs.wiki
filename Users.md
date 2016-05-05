@@ -1,12 +1,16 @@
-### GET /api/v1/users?ids=:ids
+### GET /api/v1/users
 
 Get details for a multiple users
 
 **Parameters**
 
-| Name         | Required | Notes |
-| ----         |   :--:   | ----- |
-| ids          | required | comma-separated list of user ids
+| Name    | Required | Notes |
+| ----    |   :--:   | ----- |
+| filter  | required | can filter by id or email
+
+**Sample requests**
+`GET /api/v1/users?filter[email]=jon@foo.bar,dave@foo.bar`
+`GET /api/v1/users?filter[id]=56d0d9807661670f29080000,56d0d9807661670f29080001`
 
 **Sample response**
 ```
