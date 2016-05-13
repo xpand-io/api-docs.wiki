@@ -150,6 +150,7 @@ Assign an offer to a user
 | end_date                  |          |         | format: YYYY-MM-DD
 | induction_date            |          |         | format: YYYY-MM-DD
 | induction_location_id     |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| urgent                    |          | false
 | hiring_manager_email
 | ta_team_manager_email
 | ta_local_leader_email
