@@ -91,7 +91,9 @@ Create a new user
       "last_name": "User",
       "email": "joe.user@domain.com",
       "start_date": "2012-03-20",
-      "home_address": "123 Main Street, Townsville PA 19103"
+      "home_address": {
+        line_1: "123 Main Street, Townsville PA 19103"
+      }
     }
   }
 }
@@ -108,7 +110,9 @@ Create a new user
       "last_name": "User",
       "email": "joe.user@domain.com",
       "start_date": "2012-03-20",
-      "home_address": "123 Main Street, Townsville PA 19103"
+      "home_address": {
+        "line_1": "123 Main Street, Townsville PA 19103"
+      }
     }
   }
 }
