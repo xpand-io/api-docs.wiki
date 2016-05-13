@@ -79,7 +79,7 @@ Create a new user
 | email        | required |
 | start_date   | required | format: YYYY-MM-DD |
 | phone        |
-| home_address |
+| home_address |          | Hash with any of these optional fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
 | family_size  |          | default: 1
 
 **Sample Input**
