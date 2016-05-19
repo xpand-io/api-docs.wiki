@@ -165,7 +165,7 @@ Assign an offer to a user
 | requisition_id
 | candidate_id
 | cost_center_id
-| time_type                 |          | full-time | "Full Time" or "Part Time"
+| time_type                 |          | Full Time | "Full Time" or "Part Time"
 | employee_type
 | job_code
 | job_level
