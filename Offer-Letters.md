@@ -159,12 +159,13 @@ Assign an offer to a user
 | recruiter_email
 | office_location_id        |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | hire_type
+| is_exempt                 |          |         | true or false
 | is_temp_conversion        |          |         | true or false
 | application_id
 | requisition_id
 | candidate_id
 | cost_center_id
-| time_type                 |          | full-time | "full-time" or "part-time"
+| time_type                 |          | full-time | "Full Time" or "Part Time"
 | employee_type
 | job_code
 | job_level
