@@ -1,6 +1,6 @@
 ### Notes
 
-## Offer Letter Status
+#### Offer Letter Status
 The offer letter status will always be one of these values:
 
 | Value              | Meaning
