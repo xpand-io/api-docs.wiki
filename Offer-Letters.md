@@ -38,6 +38,13 @@ Get offer letters for a user
             "id": "571a69f669702d445f000000",
             "type": "users"
           }
+        },
+        "hiring_manager": {
+          "data": {
+            "id": "573fb8527427907084000047",
+            "external_ids": { "workday": "123" },
+            "type": "users"
+          }
         }
       }
     }  
@@ -146,6 +153,7 @@ Assign an offer to a user
 | relocation_program        |          |         | probably there is some set of acceptable values?
 | work_from_home            |          | false   | true or false
 | immigration               |          | false   | true or false
+| visa_sponsorship_notes
 | start_date                |          |         | format: YYYY-MM-DD
 | end_date                  |          |         | format: YYYY-MM-DD
 | induction_date            |          |         | format: YYYY-MM-DD
