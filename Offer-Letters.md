@@ -1,3 +1,18 @@
+### Notes
+
+## Offer Letter Status
+The offer letter status will always be one of these values:
+
+| Value              | Meaning
+| -----              | -------
+| `pending_approval` | Waiting to be approved by admins
+| `approved`         | Approved and waiting to be sent by an admin
+| `admin_rejected`   | Rejected/rescinded by an admin
+| `pending`          | Pending the candidate's decision
+| `accepted`         | Accepted by the candidate
+| `declined`         | Declined by the candidate
+
+
 ### GET /api/v1/users/:id/offer_letters
 
 Get offer letters for a user
@@ -10,6 +25,7 @@ Get offer letters for a user
       "id": "56d0d9807661670f29080000",
       "type": "offer_letters",
       "attributes": {
+        "status": "pending",
         "job_title": "Steamboat Captain",
         "base_salary": "45000",
         "currency": "USD",
