@@ -25,7 +25,11 @@ Get details for a multiple users
         "first_name": "Joe",
         "last_name": "User",
         "email": "joe.user@domain.com",
-        "start_date": "2012-03-20"
+        "start_date": "2012-03-20",
+        "external_ids": {
+          "jobvite": "123",
+          "workday": "abc"
+        }
       }
     }, {
       "id": "56d0d9807661670f29080001",
@@ -55,7 +59,11 @@ Get details for a single user
       "first_name": "Joe",
       "last_name": "User",
       "email": "joe.user@domain.com",
-      "start_date": "2012-03-20"
+      "start_date": "2012-03-20",
+      "external_ids": {
+        "jobvite": "123",
+        "workday": "abc"
+      }
     }
   }
 }
