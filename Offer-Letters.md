@@ -8,10 +8,11 @@ The offer letter status will always be one of these values:
 | -----              | -------
 | `pending_approval` | Waiting to be approved by admins
 | `approved`         | Approved and waiting to be sent by an admin
-| `admin_rejected`   | Rejected/rescinded by an admin
+| `admin_rejected`   | Rejected by an admin before being sent
 | `pending`          | Pending the candidate's decision
 | `accepted`         | Accepted by the candidate
 | `declined`         | Declined by the candidate
+| `rescinded`        | Rescinded after being sent
 
 
 ### GET /api/v1/users/:id/offer_letters
