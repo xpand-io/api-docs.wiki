@@ -1,8 +1,8 @@
 ### Notes
 
-**Offer Letter Status**
+**Offer Status**
 
-The offer letter status will always be one of these values:
+The offer status will always be one of these values:
 
 | Value              | Meaning
 | -----              | -------
@@ -17,7 +17,7 @@ The offer letter status will always be one of these values:
 
 ### GET /api/v1/users/:id/offer_letters
 
-Get offer letters for a user
+Get offers for a user
 
 **Sample response**
 ```
@@ -74,7 +74,7 @@ Get offer letters for a user
 
 ### GET /api/v1/offer_letters/:id(s)
 
-Get details for one or more offer letters
+Get details for one or more offers
 
 To retrieve multiple offers, pass ids as comma separated list, for example:
 
@@ -152,7 +152,7 @@ To retrieve multiple offers, pass ids as comma separated list, for example:
 
 Assign an offer to a user
 
-**Parameters for offer letter object**
+**Parameters for offer object**
 
 | Name                      | Required | Default | Notes |
 | ----                      |   :--:   | ------- | ----- |
@@ -195,18 +195,18 @@ Assign an offer to a user
 | job_level
 
 **Notes**
-* An offer letter can only be created if there is a letter template available for the user. If none can be found, an error will be returned
-* The new offer letter will have a status of `pending_approval`
+* An offer can only be created if there is a letter template available for the user. If none can be found, an error will be returned
+* The new offer will have a status of `pending_approval`
 
 ***
 
 ### PATCH /api/v1/offer_letters/:id
 
-Update an offer letter
+Update an offer
 
-**Parameters for offer letter object**
+**Parameters for offer object**
 
-Parameters are same as for creating an offer letter (`POST /user/:id/offer_letters`) with one addition
+Parameters are same as for creating an offer (`POST /user/:id/offer_letters`) with one addition
 
 | Name                      | Required | Default | Notes |
 | ----                      |   :--:   | ------- | ----- |
@@ -220,7 +220,7 @@ Parameters are same as for creating an offer letter (`POST /user/:id/offer_lette
 
 ### DELETE /api/v1/offer_letters/:id
 
-Invalidate an offer letter
+Invalidate an offer
 
 **Notes** 
-* This does not delete the offer letter, but marks it as rejected. It will still show up in requests for `GET /user/:id/offer_letters`
+* This does not delete the offer, but marks it as rejected. It will still show up in requests for `GET /user/:id/offer_letters`
