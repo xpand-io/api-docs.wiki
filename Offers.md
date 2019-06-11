@@ -168,7 +168,6 @@ Assign an offer to a user
 | car_allowance             |          |         | integer
 | relocation                |          | false   | true or false
 | relocation_flex_allowance |          |         | integer
-| relocation_program        |          |         | probably there is some set of acceptable values?
 | work_from_home            |          | false   | true or false
 | immigration               |          | false   | true or false
 | visa_sponsorship_notes
