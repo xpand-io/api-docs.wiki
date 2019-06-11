@@ -82,12 +82,18 @@ Create a new user
 
 | Name         | Required | Notes |
 | ----         |   :--:   | ----- |
-| first_name   | required |
-| last_name    | required |
 | email        | required |
+| work_email
+| first_name   | required |
+| middle_name
+| last_name    | required |
+| title        |          | Job title
 | start_date   | required | format: YYYY-MM-DD |
 | phone        |
-| home_address |          | Hash with any of these optional fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
+| home_address |          | Hash with any of these fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
+| hire_type
+| employee_type
+| external_ids |          | Hash where key is name of external service, e.g. `{"workday": "123456"}`
 
 **Sample Input**
 ```
@@ -99,7 +105,10 @@ Create a new user
       "email": "joe.user@domain.com",
       "start_date": "2012-03-20",
       "home_address": {
-        line_1: "123 Main Street, Townsville PA 19103"
+        "line_1": "123 Main Street, Townsville PA 19103"
+      },
+      "external_ids": {
+        "workday": "123456"
       }
     }
   }
