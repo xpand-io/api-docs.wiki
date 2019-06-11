@@ -93,7 +93,7 @@ Create a new user
 | home_address |          | Hash with any of these fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
 | hire_type
 | employee_type
-| external_ids |          | Hash where key is name of external service, e.g. `{"workday": "123456"}`
+| external_ids |          | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}`
 
 **Sample Input**
 ```
