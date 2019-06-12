@@ -47,7 +47,7 @@ Get details for a multiple users
 
 ### GET /api/v1/users/:id
 
-Get details for a single user
+Get details for a single user. The id can be an Xpand ID, or an external ID in the format `external_service=external_id`, for example `GET /api/v1/users/workday=123456`
 
 **Sample response**
 ```
