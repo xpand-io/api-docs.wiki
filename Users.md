@@ -145,40 +145,15 @@ Update a user
 
 **Parameters for user object**
 
-| Name       | Required | Notes |
-| ----       |   :--:   | ----- |
-| first_name | optional ||
-| last_name  | optional ||
-| email      | optional ||
-| start_date | optional | format: YYYY-MM-DD |
+Same as for [create](https://github.com/xpand-io/api-docs/wiki/Users#post-apiv1users)
 
 **Sample Input**
-```
-{
-  "data": {
-    "attributes": {
-      "first_name": "Updated Joe",
-      "last_name": "Updated User",
-    }
-  }
-}
-```
+
+Same as for [create](https://github.com/xpand-io/api-docs/wiki/Users#post-apiv1users)
 
 **Sample response**
-```
-{
-  "data": {
-    "id": "56d0d9807661670f29080000",
-    "type": "users",
-    "attributes": {
-      "first_name": "Updated Joe",
-      "last_name": "Updated User",
-      "email": "joe.user@domain.com",
-      "start_date": "2012-03-20"
-    }
-  }
-}
-```
+
+Same as for [create](https://github.com/xpand-io/api-docs/wiki/Users#post-apiv1users)
 
 **Sample cURL request**
 
