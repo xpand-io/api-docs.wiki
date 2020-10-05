@@ -8,39 +8,70 @@ Get details for a multiple users
 | ----    |   :--:   | ----- |
 | filter  | required | can filter by id or email
 
-**Sample requests**
+**Request**
 
-`GET /api/v1/users?filter[email]=jon@foo.bar,dave@foo.bar`
+`POST /api/v1/users`
 
-`GET /api/v1/users?filter[id]=56d0d9807661670f29080000,56d0d9807661670f29080001`
+*Sample body*
+
+```
+{
+ "data": {
+   "attributes": {
+       "external_ids": {
+         "insight": "test123",
+         "workday": null
+       },
+       "candidate_status": "offer_accepted",
+       "first_name": "John",
+       "last_name": "Smith",
+       "email": "test123@xpand.io",
+       "start_date": "2020-09-08",
+       "legal_entity": "CIG",
+       "cost_center_id":"30314",
+       "employee_type": "Intern",
+       "blocked": false,
+       "relocation_type":"none",
+       "office_location_id": {
+         "workday":"CHICAGO"
+       },
+     "recruiter_ids": { 
+       "recruiter": {"workday": '45678'}, 
+       "recruiting_coordinator": {"workday":'87654'}
+     }, 
+   }
+ }
+}
+```
 
 **Sample response**
 ```
 {
-  "data": [
-    {
-      "id": "56d0d9807661670f29080000",
+  "data": {
+      "id": "5f7ba86ea51d9f356153c995",
       "type": "users",
       "attributes": {
-        "first_name": "Joe",
-        "last_name": "User",
-        "email": "joe.user@domain.com",
-        "start_date": "2012-03-20",
-        "external_ids": {
-          "jobvite": "123",
-          "workday": "abc"
-        }
+          "created_at": "2020-10-05T23:12:46Z",
+          "updated_at": "2020-10-05T23:12:46Z",
+          "first_name": "John",
+          "last_name": "Smith",
+          "email": "redacted+test123-at-xpand.io@xpand.io",
+          "start_date": "2020-09-08",
+          "home_address": null,
+          "external_ids": {
+              "insight": "test123",
+              "workday": null
+          },
+          "badge_photo": null,
+          "blocked": false,
+          "reason_blocked": null,
+          "candidate_status": "offer_accepted",
+          "cost_center_id": "30314",
+          "job_profile_id": null,
+          "relocation_type": "none",
+          "legal_entity": "CIG",
+          "recruiter_ids": {}
       }
-    }, {
-      "id": "56d0d9807661670f29080001",
-      "type": "users",
-      "attributes": {
-        "first_name": "Jen",
-        "last_name": "User",
-        "email": "jen.user@domain.com",
-        "start_date": "2012-03-23"
-      }
-    }
   }
 }
 ```
