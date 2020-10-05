@@ -80,10 +80,10 @@ Create a new user
 
 **Parameters for user object**
 
-| Name         | Required | Type  | Notes |
-| ----         |   :--:   | Sting | ----- |
-| email        | required | Sting
-| work_email   |          | Sting
+| Name         | Required | Notes |
+| ----         |   :--:   | ----- |
+| email        | required |
+| work_email
 | first_name   | required |
 | middle_name
 | last_name    | required |
