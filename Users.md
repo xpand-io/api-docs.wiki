@@ -80,20 +80,20 @@ Create a new user
 
 **Parameters for user object**
 
-| Name         | Required | Notes |
-| ----         |   :--:   | ----- |
-| email        | required |
-| work_email
-| first_name   | required |
-| middle_name
-| last_name    | required |
-| title        |          | Job title
-| start_date   | required | format: YYYY-MM-DD |
-| phone        |
-| home_address |          | Hash with any of these fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
-| hire_type
-| employee_type
-| external_ids |          | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}`
+| Name         | Required | Type   | Notes |
+| ----         |   :--:   | -----  | ----- |
+| email        | required | String
+| work_email   |          | String
+| first_name   | required | String
+| middle_name  |          | String
+| last_name    | required | String
+| title        |          | String | Job title
+| start_date   | required | String | format: YYYY-MM-DD |
+| phone        |          | String
+| home_address |          | Hash   | Hash with any of these fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
+| hire_type    |          | String
+| employee_type|          | String
+| external_ids |          | Hash   | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}`
 
 **Sample Input**
 ```
