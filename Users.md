@@ -82,8 +82,8 @@ Create a new user
 
 | Name         | Required | Type  | Notes |
 | ----         |   :--:   | Sting | ----- |
-| email        | required | Sting |
-| work_email   |          | Sting |
+| email        | required | Sting
+| work_email   |          | Sting
 | first_name   | required |
 | middle_name
 | last_name    | required |
