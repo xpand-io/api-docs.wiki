@@ -80,20 +80,22 @@ Create a new user
 
 **Parameters for user object**
 
-| Name         | Required | Type   | Notes |
-| ----         |   :--:   | -----  | ----- |
-| email        | required | String
-| work_email   |          | String
-| first_name   | required | String
-| middle_name  |          | String
-| last_name    | required | String
-| title        |          | String | Job title
-| start_date   | required | String | format: YYYY-MM-DD |
-| phone        |          | String
-| home_address |          | Hash   | Hash with any of these fields: `line_1`, `line_2`, `city`, `state`, `country`, `postal_code`                             
-| hire_type    |          | String
-| employee_type|          | String
-| external_ids |          | Hash   | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}`
+| Name              | Required | Type   | Notes |
+| ----              |   :--:   | -----  | ----- |
+| email             | required | String | Must be a valid email address
+| work_email        |          | String | Must be a valid email address
+| first_name        | required | String 
+| middle_name       |          | String
+| last_name         | required | String
+| start_date        | required | String | format: YYYY-MM-DD |                           
+| hire_type         |          | String
+| employee_type     |          | String | Accepted values: Intern, Regular
+| candidate_status  |          | String | Accepted values: offer_accepted, pre_offer
+| legal_entity      |          | String
+| cost_center_id    |          | String
+| blocked           |          | Boolean
+| office_location_id| required | Hash   | Hash where key is name of external service, e.g. `{"workday": "CHICAGO", "oracle": "New_York", 
+| external_ids      | required | Hash   | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}`
 
 **Sample Input**
 ```
