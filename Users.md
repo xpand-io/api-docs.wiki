@@ -80,8 +80,8 @@ Create a new user
 
 **Parameters for user object**
 
-| Name              | Required | Type   | Notes | Errors                                               | Validation messages
-| ----              |   :--:   | -----  | ----- | -----                                                | -----
+| Name              | Required | Type   | Notes | Validation messages
+| ----              |   :--:   | -----  | ----- | -----
 | email             | required | String | Must be a valid email address. Must be unique for each user. | Missing required params:  email, Email address already exists
 | work_email        |          | String | Must be a valid email address. Must be unique for each user. | Email address already exists
 | first_name        | required | String |                                                              | Missing required params:  first_name
