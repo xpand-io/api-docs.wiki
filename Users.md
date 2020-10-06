@@ -166,7 +166,7 @@ Create a new user
 **Sample cURL request**
 
 ```
-curl -v -X POST https://citadel-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token LrK2KR555aLh3PBYFTtZQ6VX" -d '
+curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token Ddfd33HGTTFFFww33FF" -d '
 {
 "data": {
   "attributes": {
