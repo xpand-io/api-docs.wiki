@@ -84,7 +84,7 @@ Create a new user
 | ----              |   :--:   | -----  | ----- | -----
 | email             | required | String | Must be a valid email address. Must be unique for each user. | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
 | work_email        |          | String | Must be a valid email address. Must be unique for each user. | <ul><li>Email address already exists</li> <li>Email address invalid: joe@work-example</li></ul>
-| first_name        | required | String | Must not contain numbers or special characters               | Missing required params:  first_name, Invalid characters in first name: John1
+| first_name        | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  first_name</li> <li>Invalid characters in first name: John1</li></ul>
 | middle_name       |          | String | Must not contain numbers or special characters               | Invalid characters in middle name: Sue&
 | last_name         | required | String | Must not contain numbers or special characters               | Missing required params:  last_name, Invalid characters in last name: Smith$
 | start_date        | required | String | Format: YYYY-MM-DD                                           | Missing required params:  start_date, Invalid start date: 2020/25/01                   
