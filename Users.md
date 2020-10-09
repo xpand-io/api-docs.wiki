@@ -82,13 +82,12 @@ Create a new user
 
 | Name              | Required | Type   | Notes | Validation messages
 | ----              |   :--:   | -----  | ----- | -----
-| email             | required | String | Must be a valid email address. Must be unique for each user. | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
+| email             | required | String | Must be a valid email address. Must be unique for each user. Non case-insensitive | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
 | work_email        |          | String | Must be a valid email address. Must be unique for each user. | <ul><li>Email address already exists</li> <li>Email address invalid: joe@work-example</li></ul>
 | first_name        | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  first_name</li> <li>Invalid characters in first name: John1</li></ul>
 | middle_name       |          | String | Must not contain numbers or special characters               | <ul><li>Invalid characters in middle name: Sue&</li></ul>
 | last_name         | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  last_name</li> <li>Invalid characters in last name: Smith$</li></ul>
 | start_date        | required | String | Format: YYYY-MM-DD                                           | <ul><li>Missing required params:  start_date</li> <li>Invalid start date: 2020/25/01</li></ul>                  
-| hire_type         |          | String
 | employee_type     |          | String | Accepted values: Intern, Regular                             | <ul><li>Missing required params:  last_name</li></ul>
 | candidate_status  |          | String | Accepted values: offer_accepted, pre_offer                   | <ul><li>Missing required params:  candidate_status</li></ul>
 | legal_entity      |          | String | 
