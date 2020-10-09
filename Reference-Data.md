@@ -114,7 +114,7 @@ Get details of all the Cost Centers
 {
   "data": [
     {
-      "id": "5f7b89de24a5b6310e50a7cd",
+      "id": "5f7b89de24a5b6310e50a7ce",
       "type": "list_of_values_options",
       "attributes": {
         "name": "Bridgefield Winddown",
@@ -172,7 +172,7 @@ Get details of all the Candidate Statuses
 {
   "data": [
     {
-      "id": "5f7b89de24a5b6310e50a7cd",
+      "id": "5f808783a51d9f63ca0f4b1a",
       "type": "list_of_values_options",
       "attributes": {
         "name": "Xpand Limited",
@@ -186,4 +186,3 @@ Get details of all the Candidate Statuses
 **Sample cURL request**
 
 `curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/candidate_statuses"`
-
