@@ -93,7 +93,7 @@ Create a new user
 | candidate_status  |          | String | Accepted values: offer_accepted, pre_offer                   | <ul><li>Missing required params:  candidate_status</li></ul>
 | legal_entity      |          | String | 
 | cost_center_id    |          | String |                                                              | <ul><li>Missing required params: cost_center_id</li></ul>
-| blocked           |          | Boolean| Disable a user account in Xpand
+| blocked           |          | Boolean| Disable a user account in Xpand.                             | <ul><li>Blocked can only be true or false</li></ul>
 | reason_blocked    |          | String | A brief description of why the user why the user account is being disabled in Xpand
 | external_ids      | required | Hash   | Hash where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}` (For workday, Employee ID is used)| Missing required params:  {"external_ids"=>"insight"}
 | office_location_id| required | Hash   | Hash where key is name of external service, e.g. `{"workday": "CHICAGO", "oracle": "New_York" (There must be an office location in Xpand with a matching employee id) | Missing required params:  office_location_id, Office location not found with ID: {"workday"=>"54321"}
