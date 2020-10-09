@@ -82,12 +82,12 @@ Create a new user
 
 | Name              | Required | Type   | Notes | Validation messages
 | ----              |   :--:   | -----  | ----- | -----
-| email             | required | String | Must be a valid email address. Must be unique for each user. | Missing required params:  email, Email address already exists
-| work_email        |          | String | Must be a valid email address. Must be unique for each user. | Email address already exists
-| first_name        | required | String |                                                              | Missing required params:  first_name
-| middle_name       |          | String |
-| last_name         | required | String |                                                              | Missing required params:  last_name
-| start_date        | required | String | format: YYYY-MM-DD                                           | Missing required params:  start_date                         
+| email             | required | String | Must be a valid email address. Must be unique for each user. | Missing required params:  email, Email address already exists, Email address invalid: joe@example
+| work_email        |          | String | Must be a valid email address. Must be unique for each user. | Email address already exists, Email address invalid: joe@work-example
+| first_name        | required | String | Must not contain numbers or special characters               | Missing required params:  first_name, Invalid characters in first name: John1
+| middle_name       |          | String | Must not contain numbers or special characters               | Invalid characters in middle name: Sue&
+| last_name         | required | String | Must not contain numbers or special characters               | Missing required params:  last_name, Invalid characters in last name: Smith$
+| start_date        | required | String | Format: YYYY-MM-DD                                           | Missing required params:  start_date, Invalid start date: 2020/25/01                   
 | hire_type         |          | String
 | employee_type     |          | String | Accepted values: Intern, Regular                             | Missing required params:  last_name
 | candidate_status  |          | String | Accepted values: offer_accepted, pre_offer                   | Missing required params:  candidate_status
