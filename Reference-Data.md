@@ -12,7 +12,7 @@ Get details of all the office locations
 {
   "data": [
     {
-      "id": "5ee1862b9211cd305d39f23a",
+      "id": "5ee1862b9211cd30",
       "type": "office_locations",
       "attributes": {
         "created_at": "2020-06-11T01:17:31Z",
@@ -56,11 +56,11 @@ Get details of all the Job Profiles
       "attributes": {
         "created_at": "2020-06-11T02:25:57Z",
 	      "updated_at": "2020-06-11T02:25:57Z",
-	      "name": "Macro Strategies-Business Leader-L8",
-	      "reference_id": "10802",
-	      "job_family_id": "Business Leader",
-	      "job_family_group_id": "134bed8c92aa01c018c0902dbc28159b",
-	      "career_track_level": "L8"
+	      "name": "Profile 1",
+	      "reference_id": "PF1",
+	      "job_family_id": "Profile family",
+	      "job_family_group_id": "134bed8c92aa01c018c09",
+	      "career_track_level": "Level8"
       }
     }
   ]
@@ -85,11 +85,11 @@ Get details of all the Employee Types
 {
   "data": [
     {
-      "id": "5f7b89e824a5b6310e50ab78",
+      "id": "5f7b89e824a5b",
       "type": "list_of_values_options",
       "attributes": {
-        "name": "Intern (Fixed Term) (Trainee)",
-        "value": "Intern"
+        "name": "Employee",
+        "value": "Employee"
       }
     }
   ]
@@ -117,8 +117,8 @@ Get details of all the Cost Centers
       "id": "5f7b89de24a5b6310e50a7ce",
       "type": "list_of_values_options",
       "attributes": {
-        "name": "Bridgefield Winddown",
-        "value": "7R000"
+        "name": "Cost Center",
+        "value": "CC"
       }
     }
   ]
@@ -143,7 +143,7 @@ Get details of all the Legal Entities
 {
   "data": [
     {
-      "id": "5f7b89de24a5b6310e50a7cd",
+      "id": "5f7b89de24a5b6310e",
       "type": "list_of_values_options",
       "attributes": {
         "name": "Xpand Limited",
@@ -172,7 +172,7 @@ Get details of all the Candidate Statuses
 {
   "data": [
     {
-      "id": "5f808783a51d9f63ca0f4b1a",
+      "id": "5f808783a51d9f63ca",
       "type": "list_of_values_options",
       "attributes": {
         "name": "Xpand Limited",
