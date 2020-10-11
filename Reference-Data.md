@@ -175,8 +175,8 @@ Get details of all the Candidate Statuses
       "id": "5f808783a51d9f63ca",
       "type": "list_of_values_options",
       "attributes": {
-        "name": "Xpand Limited",
-        "value": "XPL"
+        "name": "Accepted",
+        "value": "accepted"
       }
     }
   ]
