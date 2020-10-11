@@ -27,8 +27,8 @@ Get details for a multiple users
         "email": "joe.user@domain.com",
         "start_date": "2012-03-20",
         "external_ids": {
-          "jobvite": "123",
-          "workday": "abc"
+          "ATS_ID": "123",
+          "HRIS_ID": "abc"
         }
       }
     }, {
@@ -61,8 +61,8 @@ Get details for a single user. The id can be an Xpand ID, or an external ID in t
       "email": "joe.user@domain.com",
       "start_date": "2012-03-20",
       "external_ids": {
-        "jobvite": "123",
-        "workday": "abc"
+        "ATS_ID": "123",
+        "HRIS_ID": "abc"
       }
     }
   }
@@ -105,25 +105,25 @@ Create a new user
  "data": {
    "attributes": {
        "external_ids": {
-         "insight": "test123",
-         "workday": null
+         "ATS_ID": "test123",
+         "HRIS_ID": null
        },
        "candidate_status": "offer_accepted",
        "first_name": "Joe",
        "last_name": "User",
        "email": "test123@xpand.io",
        "start_date": "2020-09-08",
-       "legal_entity": "CIG",
-       "cost_center_id":"30314",
+       "legal_entity": "LE1",
+       "cost_center_id":"CC1",
        "employee_type": "Intern",
        "blocked": false,
        "relocation_type":"none",
        "office_location_id": {
-         "workday":"CHICAGO"
+         "HRIS_ID":"NEWYORK"
        },
      "recruiter_ids": { 
-       "recruiter": {"workday": '45678'}, 
-       "recruiting_coordinator": {"workday":'87654'}
+       "recruiter": {"HRIS_ID": '45678'}, 
+       "recruiting_coordinator": {"HRIS_ID":'87654'}
      }, 
    }
  }
@@ -145,17 +145,17 @@ Create a new user
         "start_date": "2020-09-08",
         "home_address": null,
         "external_ids": {
-            "insight": "test123",
-            "workday": null
+            "ATS_ID": "test123",
+            "HRIS_ID": null
         },
         "badge_photo": null,
         "blocked": false,
         "reason_blocked": null,
         "candidate_status": "offer_accepted",
-        "cost_center_id": "30314",
+        "cost_center_id": "CC1",
         "job_profile_id": null,
         "relocation_type": "none",
-        "legal_entity": "CIG",
+        "legal_entity": "LE1",
         "recruiter_ids": {}
     }
   }
@@ -165,23 +165,23 @@ Create a new user
 **Sample cURL request**
 
 ```
-curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token Ddfd33HGTTFFFww33FF" -d '
+curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
 {
 "data": {
   "attributes": {
     "external_ids": {
-      "insight": "test123", 
-      "workday": nil
+      "ATS_ID": "test123", 
+      "HRIS_ID": nil
     }, 
     "candidate_status": "pre_offer", 
     "first_name": "Joe", 
     "last_name": "User", 
     "email": "test123@xpand.io", 
     "start_date": "2100-01-01", 
-    "legal_entity": "CS1", 
+    "legal_entity": "LE1", 
     "recruiter_ids": {
-      "recruiter": {"workday": "012599"}, 
-      "recruiting_coordinator": {"workday": "018004"}
+      "recruiter": {"HRIS_ID": "012599"}, 
+      "recruiting_coordinator": {"HRIS_ID": "018004"}
     }, 
     "employee_type": "Regular", 
     "blocked": false}
