@@ -47,7 +47,7 @@ Get details for a multiple users
 
 ### GET /api/v1/users/:id
 
-Get details for a single user. The id can be an Xpand ID, or an external ID in the format `external_service=external_id`, for example `GET /api/v1/users/workday=123456`
+Get details for a single user. The id can be an Xpand ID, or an external ID in the format `external_service=external_id`, for example `GET /api/v1/users/HRIS_ID=123456`
 
 **Sample response**
 ```
@@ -94,9 +94,9 @@ Create a new user
 | cost_center_id    |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing cost center values. | <ul><li>Missing required params: cost_center_id</li></ul>
 | blocked           |          | Boolean| Disable or enable a user account in Xpand.                             | <ul><li>Blocked can only be true or false</li></ul>
 | reason_blocked    |          | String | A brief description of why the user why the user account is being disabled in Xpand
-| external_ids      | required | JSON   | JSON where key is name of external service, e.g. `{"workday": "123456", "insight": "123456"}`. Only "workday" and "insight" are allowd keys. (For workday, Employee ID is used)| <ul><li>Missing required params:  {"external_ids"=>"insight"}</li><li>Invalid external ids:  bad_id_key</li></ul>
-| office_location_id| required | JSON   | JSON where key is name of external service, e.g. `{"workday": "CHICAGO". There must be an office location in Xpand with a matching employee id. See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing office location external ids | <ul><li>Missing required params:  office_location_id, Office location not found with ID: {"workday"=>"54321"}</li> <li>Office location not found for: {:office_location_id=>\"111\"}</li></ul>
-| recruiter_ids     | required | JSON   | JSON where key is name of external service, e.g. `{"workday": "123456", "oracle": "123456", "success_factors": "123456"}` (There must be a recruter in Xpand or Workday with a matching employee id) | <ul><li>Missing required params:  recruiter</li> <li>Missing required params: recruiting_coordinator</li> <li>Recruiter not found with ID: {:recruiter=>{"workday"=>"12345"}}</li></ul>
+| external_ids      | required | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "123456", "ATS_ID": "123456"}`. Only "HRIS_ID" and "ATS_ID" are allowd keys. (For workday, Employee ID is used)| <ul><li>Missing required params:  {"external_ids"=>"ATS_ID"}</li><li>Invalid external ids:  bad_id_key</li></ul>
+| office_location_id| required | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "NEWYORK". There must be an office location in Xpand with a matching employee id. See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing office location external ids | <ul><li>Missing required params:  office_location_id, Office location not found with ID: {"workday"=>"54321"}</li> <li>Office location not found for: {:office_location_id=>\"111\"}</li></ul>
+| recruiter_ids     | required | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "123456"}` (There must be a recruiter in Xpand or HRIS with a matching employee id) | <ul><li>Missing required params:  recruiter</li> <li>Missing required params: recruiting_coordinator</li> <li>Recruiter not found with ID: {:recruiter=>{"HRIS_ID"=>"12345"}}</li></ul>
 
 
 **Sample Input**
