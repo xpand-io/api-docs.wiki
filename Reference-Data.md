@@ -25,7 +25,7 @@ Get details of all the office locations
         "state": "New York",
         "country": "United States",
         "external_ids": {
-            "HRIS_ID": "abc"
+            "HRIS_ID": "NEWYORK"
         }
       }
     }
