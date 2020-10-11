@@ -25,7 +25,7 @@ Get details of all the office locations
         "state": "New York",
         "country": "United States",
         "external_ids": {
-            "workday": "abc"
+            "HRIS_ID": "abc"
         }
       }
     }
@@ -52,7 +52,7 @@ Get details of all the Job Profiles
   "data": [
     {
       "id": "5ee196359211cd2d735f28c9",
-      "type": "workday_job_profiles",
+      "type": "job_profiles",
       "attributes": {
         "created_at": "2020-06-11T02:25:57Z",
 	      "updated_at": "2020-06-11T02:25:57Z",
