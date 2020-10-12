@@ -87,7 +87,7 @@ Create a new user
 | first_name        | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  first_name</li> <li>Invalid characters in first name: John1</li></ul>
 | middle_name       |          | String | Must not contain numbers or special characters               | <ul><li>Invalid characters in middle name: Sue&</li></ul>
 | last_name         | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  last_name</li> <li>Invalid characters in last name: Smith$</li></ul>
-| start_date        | required | String | Format: YYYY-MM-DD                                           | <ul><li>Missing required params:  start_date</li> <li>Invalid start date: 2020/25/01</li></ul>                  
+| start_date        | required | String | Format: YYYY-MM-DD. Can be past, present, or future dates.   | <ul><li>Missing required params:  start_date</li> <li>Invalid start date: 2020/25/01</li></ul>                  
 | employee_type     | required for offer_accepted | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed employee type values.                            | <ul><li>Missing required params:  last_name</li></ul>
 | candidate_status  | required | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed candidate status values. | <ul><li>Missing required params:  candidate_status</li></ul>
 | legal_entity      |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing legal entity values.
