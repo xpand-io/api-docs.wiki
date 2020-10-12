@@ -82,7 +82,7 @@ Create a new user
 
 | Name              | Required | Type   | Notes | Validation messages
 | ----              |   :--:   | -----  | ----- | -----
-| email             | required | String | Must be a valid email address. Must be unique for each user. Non case-insensitive | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
+| email             | required | String | Must be a valid email address. Must be unique for each user. Non case-sensitive | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
 | work_email        |          | String | Must be a valid email address. Must be unique for each user. | <ul><li>Email address already exists</li> <li>Email address invalid: joe@work-example</li></ul>
 | first_name        | required | String | Must not contain numbers or special characters               | <ul><li>Missing required params:  first_name</li> <li>Invalid characters in first name: John1</li></ul>
 | middle_name       |          | String | Must not contain numbers or special characters               | <ul><li>Invalid characters in middle name: Sue&</li></ul>
