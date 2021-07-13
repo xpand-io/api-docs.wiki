@@ -126,9 +126,7 @@ Create a new user
        "recruiter": {"HRIS_ID": '45678'}, 
        "recruiting_coordinator": {"HRIS_ID":'87654'}
      }, 
-     "manager_id": { 
-       {"HRIS_ID": '45678'}
-     }, 
+     "manager_id": { "HRIS_ID": '45678'}, 
    }
  }
 }
@@ -188,9 +186,7 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "recruiter": {"HRIS_ID": "012599"}, 
       "recruiting_coordinator": {"HRIS_ID": "018004"}
     }, 
-    "manager_id": {
-      {"HRIS_ID": "012599"}
-    }, 
+    "manager_id": {"HRIS_ID": "012599"}, 
     "employee_type": "Regular", 
     "blocked": false}
   }
