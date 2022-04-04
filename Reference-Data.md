@@ -186,3 +186,32 @@ Get details of all the Candidate Statuses
 **Sample cURL request**
 
 `curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/candidate_statuses"`
+
+##  Job Levels
+
+### GET /api/v1/users/job_levels
+Get details of all the Job Levels
+
+**Sample requests**
+
+`GET /api/v1/users/job_levels`
+
+**Sample response**
+```
+{
+  "data": [
+    {
+      "id": "5f7b89e824a5b",
+      "type": "list_of_values_options",
+      "attributes": {
+        "name": "L1",
+        "value": "L1"
+      }
+    }
+  ]
+}
+```
+
+**Sample cURL request**
+
+`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/users/job_levels"`
