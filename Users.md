@@ -101,7 +101,7 @@ Create a new user
 | confidential   |required for offer_extended candidates | Boolean| Confidential flag for user account in Xpand.                             | <ul><li>Confidential can only be true or false</li></ul>
 | offer_extended_date   |required for offer_extended candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
 | job_level   |required for offer_extended candidates | String| See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed job level values.                            | <ul><li>Missing required params:  job_level</li></ul>
-| offer_decision_date   |required for offer_rejected or offer_extended candidates | Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
+| offer_decision_date   |required for offer_rejected or offer_extended candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
 
 
 **Sample Input**
