@@ -253,15 +253,13 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
 "data": {
   "attributes": {
     "external_ids": {
-         "ATS_ID": "test123",
-         "HRIS_ID": null
-       },
-       "candidate_status": "offer_rejected",
-       "offer_decision_date": "2022-04-05"
+      "ATS_ID": "test123", 
+      "HRIS_ID": nil
+    }, 
+    "candidate_status": "offer_rejected",
     }
   }
 }'
-```
 ---
 ### PATCH /api/v1/users/:id
 
