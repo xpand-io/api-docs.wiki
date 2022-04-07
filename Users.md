@@ -257,9 +257,12 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "HRIS_ID": nil
     }, 
     "candidate_status": "offer_rejected",
+       "offer_decision_date": "2022-04-05"
     }
   }
 }'
+```
+
 ---
 ### PATCH /api/v1/users/:id
 
