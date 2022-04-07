@@ -249,7 +249,7 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
 **Sample cURL request for Offer Rejected**
 
 
-`
+```
 curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
 {
 "data": {
@@ -263,7 +263,7 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
     }
   }
 }'
-`
+```
 
 ---
 ### PATCH /api/v1/users/:id
