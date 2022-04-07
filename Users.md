@@ -257,19 +257,9 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "ATS_ID": "test123", 
       "HRIS_ID": nil
     }, 
-    "candidate_status": "pre_offer", 
-    "first_name": "Joe", 
-    "last_name": "User", 
-    "email": "test123@xpand.io", 
-    "start_date": "2100-01-01", 
-    "legal_entity": "LE1", 
-    "recruiter_ids": {
-      "recruiter": {"HRIS_ID": "012599"}, 
-      "recruiting_coordinator": {"HRIS_ID": "018004"}
-    }, 
-    "manager_id": {"HRIS_ID": "012599"}, 
-    "employee_type": "Regular", 
-    "blocked": false}
+    "candidate_status": "offer_rejected",
+    "offer_decision_date": "2022-04-05"
+    }
   }
 }'
 `
