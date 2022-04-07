@@ -247,21 +247,21 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
 
 **Sample cURL request for Offer Rejected**
 
-```
-curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
-{
-"data": {
-  "attributes": {
-    "external_ids": {
-      "ATS_ID": "test123", 
-      "HRIS_ID": nil
-    }, 
-    "candidate_status": "offer_rejected",
-       "offer_decision_date": "2022-04-05"
-    }
-  }
-}'
-```
+
+`curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '`
+`{`
+`"data": {`
+  `"attributes": {`
+    `"external_ids": {`
+      `"ATS_ID": "test123", `
+      `"HRIS_ID": nil`
+    `}, `
+    `"candidate_status": "offer_rejected",`
+       `"offer_decision_date": "2022-04-05"`
+    `}`
+  `}`
+`}'`
+
 
 ---
 ### PATCH /api/v1/users/:id
