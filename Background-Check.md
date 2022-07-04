@@ -1,30 +1,23 @@
-### POST api/v1/background_check_reports/#{vendor}
+### POST /api/v1/background_check_reports/VENDOR_NAME
 
-This API allows background check vendors to push the status updates when there is an update in the BGC system.
+Allows background check vendors to push Xpand a list of updated Report IDs when there is an update in their systems. VENDOR_NAME will be unique to the Background Check provider.
 
-**Sample Input Offer Accepted**
-```
+**Sample Payload**
+```json
 {
  "data": {
-   "attributes": {
-       {
-         "RequestIds": [266,267]
-       }
-     }
-   }
+   "ReportIDs": [266,267]
+ }
 }
 ```
 
-**Sample cURL request for BGC updates**
+**Sample Request**
 
 ```
-curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
+curl -v -X POST https://domain-staging.xpand.io/api/v1/background_check_reports/VENDOR_NAME -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
 {
-"data": {
-  "attributes": {
-    {
-      "RequestIds": [266,267]
-    }
+  "data": {
+    "ReportIDs": [266,267]
   }
 }'
 ```
