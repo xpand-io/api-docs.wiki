@@ -43,6 +43,3 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
   }
 }'
 ```
-
-
-```
