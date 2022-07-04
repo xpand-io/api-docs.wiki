@@ -1,4 +1,4 @@
-### POST api/v1/background_check_reports/vendor
+### POST api/v1/background_check_reports/#{vendor}
 
 This API allows background check vendors to push the status updates when there is an update in the BGC system.
 
