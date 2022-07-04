@@ -8,7 +8,7 @@ This API allows background check vendors to push the status updates when there i
  "data": {
    "attributes": {
        {
-         "RequestIds": [266]
+         "RequestIds": [266, 267]
        }
      }
    }
@@ -23,7 +23,7 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
 "data": {
   "attributes": {
     {
-      "RequestIds": [266]
+      "RequestIds": [266, 267]
     }
   }
 }'
