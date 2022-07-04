@@ -1,0 +1,1 @@
+This API allows a background check vendors to push the updates to Xpand when there is a change in BGC systems.
