@@ -15,17 +15,6 @@ This API allows background check vendors to push the status updates when there i
 }
 ```
 
-**Sample Response**
-```
-{
-  "data": {
-    "attributes": {
-       
-    }
-  }
-}
-```
-
 **Sample cURL request for BGC updates**
 
 ```
