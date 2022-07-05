@@ -1,6 +1,6 @@
 ### POST /api/v1/background_check_reports/VENDOR_NAME
 
-Allows background check vendors to push Xpand a list of updated Report IDs when there is an update in their systems. VENDOR_NAME will be unique to the Background Check provider.
+Allows background check vendors to push Xpand a list of updated Report IDs when there is an update in their systems. VENDOR_NAME, USERNAME, and PASSWORD will be provided by Xpand and will be unique to the Background Check provider.
 
 **Sample Payload**
 ```json
