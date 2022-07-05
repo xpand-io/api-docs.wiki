@@ -14,9 +14,12 @@ Allows background check vendors to push Xpand a list of updated Report IDs when 
 **Sample Request**
 
 ```shell
-curl -v -X POST https://domain-staging.xpand.io/api/v1/background_check_reports/VENDOR_NAME \
--H "Content-Type: application/json" \
--H "Accept: application/json" \
--H "Authorization: Token YOUR_API_KEY" \
--d '{ "data": { "ReportIDs": [266,267] } }'
+curl \
+  --verbose \
+  --request POST \
+  --user USERNAME:PASSWORD \
+  --header "Content-Type: application/json" \
+  --header "Accept: application/json" \
+  --data '{ "data": { "ReportIDs": [266,267] } }' \
+  https://domain-staging.xpand.io/api/v1/background_check_reports/VENDOR_NAME
 ```
