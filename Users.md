@@ -102,7 +102,7 @@ Create a new user
 | offer_extended_date   |required for offer_extended candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
 | job_level   |required for offer_extended candidates | String| See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed job level values.                            | <ul><li>Missing required params:  job_level</li></ul>
 | offer_decision_date   |required for offer_rejected or offer_accepted candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
-| documents      | required for offer_extended candidates | Array  | Array which holds the collection of document information, e.g. `"documents": [{}] `.| <ul><li>Missing required params: document_type, document_number, issued_date</li><li>Invalid issue date: 2020/25/01</li><li>Expiry date cannot be a past date</li><li>Invalid document_type: Doc</li></ul>
+| documents      | required for offer_extended candidates | Array  | Array which holds the collection of document information, e.g. `"documents": [{"document_type": "string", #Type of document for the case eg. Passport, Driving Licence. Visa}] `.| <ul><li>Missing required params: document_type, document_number, issued_date</li><li>Invalid issue date: 2020/25/01</li><li>Expiry date cannot be a past date</li><li>Invalid document_type: Doc</li></ul>
 
 
 **Sample Input Offer Accepted**
