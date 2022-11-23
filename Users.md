@@ -109,65 +109,72 @@ Create a new user
 **Sample Input Offer Accepted**
 ```
 {
- "data": {
-   "attributes": {
-       "external_ids": {
-         "ATS_ID": "test123",
-         "HRIS_ID": null
-       },
-       "candidate_status": "offer_accepted",
-       "first_name": "Joe",
-       "last_name": "User",
-       "email": "test123@xpand.io",
-       "start_date": "2020-09-08",
-       "legal_entity": "LE1",
-       "cost_center_id":"CC1",
-       "employee_type": "Intern",
-       "blocked": false,
-       "relocation_type":"none",
-       "office_location_id": {
-         "HRIS_ID":"NEWYORK"
-       },
-     "recruiter_ids": { 
-       "recruiter": {"HRIS_ID": '45678'}, 
-       "recruiting_coordinator": {"HRIS_ID":'87654'}
-     }, 
-     "manager_id": { "HRIS_ID": '45678'},
-     "documents": [
-    {
-        "document_type": "string", /* Type of document for the case eg. Passport, Driving Licence. Visa */
-        "document_number": "string", /* Identification number for the document eg. Passport number for a Passport. */
-        "document_title": "string", /* Title of the document. */
-        "document_description": "string", /* Description of the document. */
-        "issuer": "string", /* Issuing authority for the document. */
-        "issuer_city": "string", /* City which is the issuing authority of the document. */
-        "issuer_state": "string", /* State or Province which is the issuing authority of the document. */
-        "issuer_country": "string", /* Country which is the issuing authority of the document. */
-        "issued_date": "string", /* Date on which the document was issued. */
-        "expiry_date": "string", /* Expiry date of the document. */
-        "files": [
-            {
-                "file_name": "string", /* File Name. */
-                "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+    "data": {
+        "attributes": {
+            "external_ids": {
+                "ATS_ID": "test123",
+                "HRIS_ID": null
+            },
+            "candidate_status": "offer_accepted",
+            "first_name": "Joe",
+            "last_name": "User",
+            "email": "test123@xpand.io",
+            "start_date": "2020-09-08",
+            "legal_entity": "LE1",
+            "cost_center_id": "CC1",
+            "employee_type": "Intern",
+            "blocked": false,
+            "relocation_type": "none",
+            "office_location_id": {
+                "HRIS_ID": "NEWYORK"
+            },
+            "recruiter_ids": {
+                "recruiter": {
+                    "HRIS_ID": "45678"
+                },
+                "recruiting_coordinator": {
+                    "HRIS_ID":"87654"
+                }
+            },
+            "manager_id": {
+                "HRIS_ID": "45678"
+            },
+            "documents": [
+                {
+                    "document_type": "string", /* Type of document for the case eg. Passport, Driving Licence. Visa */
+                    "document_number": "string", /* Identification number for the document eg. Passport number for a Passport. */
+                    "document_title": "string", /* Title of the document. */
+                    "document_description": "string", /* Description of the document. */
+                    "issuer": "string", /* Issuing authority for the document. */
+                    "issuer_city": "string", /* City which is the issuing authority of the document. */
+                    "issuer_state": "string", /* State or Province which is the issuing authority of the document. */
+                    "issuer_country": "string", /* Country which is the issuing authority of the document. */
+                    "issued_date": "string", /* Date on which the document was issued. */
+                    "expiry_date": "string", /* Expiry date of the document. */
+                    "files": [
+                        {
+                            "file_name": "string", /* File Name. */
+                            "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+                        }
+                    ]
+                }
+            ],
+            "job_data": {
+                "division": "",
+                "job_title": "",
+                "base_salary": "",
+                "salary_currency": "",
+                "job_description": "",
+                "job_requirements": "",
+                "weekly_work_hours": "",
+                "cost_center": "",
+                "job_family": "",
+                "job_level": "",
+                "business_unit": "",
+                "department": ""
             }
-        ]
-    }],
-    "job_data": {
-      "division": "",
-      "job_title": "",
-      "base_salary": "",
-      "salary_currency": "",
-      "job_description": "",
-      "job_requirements": "",
-      "weekly_work_hours": "",
-      "cost_center": "",
-      "job_family": "",
-      "job_level": "",
-      "business_unit": "",
-      "department": ""
+        }
     }
-   }
- }
 }
 ```
 
