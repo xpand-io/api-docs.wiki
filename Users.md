@@ -168,37 +168,37 @@ Create a new user
                }
             ],
             "work_experiences": [
-  {
-    "employer": "string", /* Company Name */
-    "employee_id": "string", /* Employee Code */
-    "start_date": "string", /* Year Started */
-    "end_date": "string", /* Year of Ended */
-    "current": "string", /* Current Employer */
-    "job_title": "string", /* Designation */
-    "department": "string", /* Department */
-    "employment_type": "string", /* Employment Type Regular/Contractor */
-    "reason_for_leaving": "string", /* Reason for Leaving */
-    "manager_name": "string", /* Manager Name */
-    "manager_phone": "string", /* Manager Phone */
-    "manager_email": "string", /* Manager Email */
-    "hr_name": "string", /* HR Name */
-    "hr_phone": "string", /* HR Phone */
-    "hr_email": "string", /* HR Email */
-    "address": {
-      "street": "string",
-      "city": "string",
-      "state": "string",
-      "postal_code": "string",
-      "country": "string"
-    },
-    "files": [
-      {
-        "file_name": "string", /* File Name. */
-        "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
-      }
-    ]
-  }
-],
+                 {
+                   "employer": "string", /* Company Name */
+                   "employee_id": "string", /* Employee Code */
+                   "start_date": "string", /* Year Started */
+                   "end_date": "string", /* Year of Ended */
+                   "current": "string", /* Current Employer */
+                   "job_title": "string", /* Designation */
+                   "department": "string", /* Department */
+                   "employment_type": "string", /* Employment Type Regular/Contractor */
+                   "reason_for_leaving": "string", /* Reason for Leaving */
+                   "manager_name": "string", /* Manager Name */
+                   "manager_phone": "string", /* Manager Phone */
+                   "manager_email": "string", /* Manager Email */
+                   "hr_name": "string", /* HR Name */
+                   "hr_phone": "string", /* HR Phone */
+                   "hr_email": "string", /* HR Email */
+                   "address": {
+                     "street": "string",
+                     "city": "string",
+                     "state": "string",
+                     "postal_code": "string",
+                     "country": "string"
+                   },
+                   "files": [
+                    {
+                      "file_name": "string", /* File Name. */
+                      "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+                    }
+                   ]
+                 }
+             ],
             "documents": [
                 {
                     "document_type": "string", /* Type of document for the case eg. Passport, Driving Licence. Visa */
