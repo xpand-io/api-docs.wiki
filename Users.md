@@ -140,6 +140,32 @@ Create a new user
             "manager_id": {
                 "HRIS_ID": "45678"
             },
+            "educations": [
+               {
+                 "school_name": "string", /* College/ Institute/ University, Location */
+                 "degree": "string", /* Course Name / Qualification/ Program Type */
+                 "start_date": "string", /* Year Started */
+                 "end_date": "string", /* Year of Passing */
+                 "student_id": "string", /* Roll No/ Registration No/Enrollment No. */
+                 "time_type": "string", /* Mode of Qualification/(Full Time/Part Time) */
+                 "specialization": "string", /* Specialization */
+                 "graduation_date": "string", /* Graduation Date */
+                 "grade": "string", /* Grade */
+                 "address": {
+                    "street": "string",
+                    "city": "string",
+                    "state": "string",
+                    "postal_code": "string",
+                    "country": "string"
+                 },
+                 "files": [
+                    {
+                      "file_name": "string", /* File Name. */
+                      "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+                    }
+                 ]
+               }
+            ],
             "documents": [
                 {
                     "document_type": "string", /* Type of document for the case eg. Passport, Driving Licence. Visa */
