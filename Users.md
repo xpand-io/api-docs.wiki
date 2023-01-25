@@ -80,8 +80,8 @@ Create a new user
 
 **Parameters for user object**
 
-| Name              | Required | Type   | Notes | Validation messages
-| ----              |   :--:   | -----  | ----- | -----
+| Name              | Required | Type   | Notes   | Validation messages
+| ----              |   :--:   | -----  | -----   | -----
 | email             | required | String | Must be a valid email address. Must be unique for each user. Non case-sensitive. <br> Regex validation: ^(?!.*\.\.)[a-zA-Z0-9][\w\-.]*@[A-Za-z\d\-]+(\.[A-Za-z\d\-]+)*\.[A-Za-z]+$ | <ul><li>Missing required params:  email</li> <li>Email address already exists</li> <li>Email address invalid: joe@example</li></ul>
 | work_email        |          | String | Must be a valid email address. Must be unique for each user. | <ul><li>Email address already exists</li> <li>Email address invalid: joe@work-example</li></ul>
 | first_name        | required | String | Must not contain numbers or any of the following special characters !@#$%^&*() | <ul><li>Missing required params:  first_name</li> <li>First name has invalid characters</li></ul>
