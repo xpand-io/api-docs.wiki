@@ -1,6 +1,6 @@
 ### GET /api/v1/users
 
-Get details for a multiple users
+Get details for a multiple users.
 
 **Parameters**
 
