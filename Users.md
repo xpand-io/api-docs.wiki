@@ -224,19 +224,33 @@ Create a new user
                     ]
                 }
             ],
-            "job_data": {
-                "division": "",
-                "job_title": "",
-                "base_salary": "",
-                "salary_currency": "",
-                "job_description": "",
-                "job_requirements": "",
-                "weekly_work_hours": "",
-                "cost_center": "",
-                "job_family": "",
-                "job_level": "",
-                "business_unit": "",
-                "department": ""
+            "position_data": {
+              "job_family": "",
+              "business_unit": "",
+              "department": "",
+              "position_type": "",
+              "pay_rate": "",
+              "division": "",
+              "job_title": "",
+              "weekly_work_hours": "",
+              "job_level": "",
+              "cost_center_id": ""
+             },
+            "offer_data": {
+               "job_application_id": "",
+               "offer_id": "",
+               "offer_dispositioned": "",
+               "campus": "",
+               "compensation": "",
+               "compensation_currency": "",
+               "non_compete_duration": "",
+               "supplemental_non_compete_duration": "",
+               "flsa_status": "",
+               "respond_by_date": "",
+               "attorney_only": "",
+               "confidential": "",
+               "regulated": "",
+               "regulated_status": ""
             }
         }
     }
