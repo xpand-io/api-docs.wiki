@@ -97,7 +97,7 @@ Create a new user
 | hris_id        | | String | This is the employee id of the Human Resource Information Systems (HRIS) | <ul><li>Missing required params:  hris_id</li></ul>
 | office_location_id| required | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "NEWYORK". There must be an office location in Xpand with a matching employee id. See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing office location external ids | <ul><li>Missing required params:  office_location_id, Office location not found with ID: {"HRIS_ID"=>"54321"}</li> <li>Office location not found for: {:office_location_id=>\"111\"}</li></ul>
 | recruiter_ids     | | JSON   | JSON where key is name of external service, e.g. `{:recruiter=>{"HRIS_SYS"=>"12345"}, recruiting_manager=>{"HRIS_SYS"=>"56789"}}` (There must be a recruiter in Xpand or HRIS_SYS(Ex: workday) with a matching employee id) | <ul><li>Missing required params:  recruiter</li> <li>Missing required params: recruiting_coordinator</li> <li>Recruiter not found with ID: {:recruiter=>{"HRIS_SYS"=>"12345"}}</li></ul>
-| manager_id     | optional | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "123456"}` (There must be a manager in Xpand or HRIS with a matching employee id) | <ul><li>Manager not found with ID: #{HRIS_ID}</li></ul>
+| manager_ids     | optional | JSON   | JSON where key is name of external service, e.g. `{"HRIS_SYS": ["123456", "45678"]}` (There must be a manager in Xpand or HRIS with a matching employee id) | <ul><li>Manager not found with ID: #{HRIS_ID}</li></ul>
 | confidential   |required for offer_extended candidates | Boolean| Confidential flag for user account in Xpand.                             | <ul><li>Confidential can only be true or false</li></ul>
 | offer_extended_date   |required for offer_extended candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
 | offer_decision_date   |required for offer_rejected or offer_accepted candidates | String| Format: YYYY-MM-DD. Can be past dates only.                             | <ul><li>Missing required params:  offer_extended_date</li> <li>Invalid offer extended date: 2020/25/01</li><li>offer extended date cannot be in future date</li></ul>
@@ -143,8 +143,8 @@ Create a new user
                     "HRIS_SYS":"87654"
                 }
             },
-            "manager_id": {
-                "HRIS_ID": "45678"
+            "manager_ids": {
+                "HRIS_ID": ["45678", "45678"]
             },
             "educations": [
                {
