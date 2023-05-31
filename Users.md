@@ -134,10 +134,13 @@ Create a new user
             },
             "recruiter_ids": {
                 "recruiter": {
-                    "HRIS_ID": "45678"
+                    "HRIS_SYS": "45678"
                 },
                 "recruiting_coordinator": {
-                    "HRIS_ID":"87654"
+                    "HRIS_SYS":"87654"
+                },
+                "recruiting_manager": {
+                    "HRIS_SYS":"87654"
                 }
             },
             "manager_id": {
@@ -291,8 +294,9 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
     "start_date": "2100-01-01", 
     "legal_entity": "LE1", 
     "recruiter_ids": {
-      "recruiter": {"HRIS_ID": "012599"}, 
-      "recruiting_coordinator": {"HRIS_ID": "018004"}
+      "recruiter": {"HRIS_SYS": "012599"}, 
+      "recruiting_coordinator": {"HRIS_SYS": "018004"}
+      "recruiting_manager": {"HRIS_SYS": "018004"}
     }, 
     "manager_id": {"HRIS_ID": "012599"}, 
     "employee_type": "Regular", 
@@ -386,7 +390,8 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "email": "email@xpand.io",
       "recruiter_ids" : {
         "recruiter": {"workday": "0946"},
-        "recruiting_coordinator": {"workday": "0946"}
+        "recruiting_coordinator": {"workday": "0946"},
+        "recruiting_manager": {"workday": "0946"}
       },
       "confidential": true,
       "job_level": "S1"
@@ -449,7 +454,8 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "email": "email@xpand.io",
       "recruiter_ids" : {
         "recruiter": {"workday": "0946"},
-        "recruiting_coordinator": {"workday": "0946"}
+        "recruiting_coordinator": {"workday": "0946"},
+        "recruiting_manager": {"workday": "0946"}
       },
       "confidential": true,
       "job_level": "S1"
