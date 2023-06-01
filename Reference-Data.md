@@ -1,3 +1,67 @@
+##  Reference Data
+
+### POST /api/v1/list_of_values_map
+To create reference values
+
+**Sample requests**
+
+`POST https://domain-staging.xpand.io/api/v1/list_of_values_map`
+
+**Sample response**
+```
+{
+  "data": {
+    "attributes": {
+      "name": "marital_status",
+      "options": [
+        {
+          "name": "Married",
+          "value": "married",
+          "valid_country": "ind",
+          "deprecated": false
+        },
+        {
+          "name": "Single",
+          "value": "single",
+          "valid_country": "",
+          "deprecated": false
+        }
+      ]
+    }
+  }
+}
+```
+
+**Sample cURL request**
+
+curl -v -X POST https://domain-staging.xpand.io/api/v1/list_of_values_map -H "Content-Type: application/json" -H 'Accept: application/json' -H "Authorization: Token YOUR_API_KEY" -d '
+{
+"data": {
+  "attributes": {
+    "name": "marital_status",
+    "options": [
+      {
+        "name": "Married",
+        "value": "married",
+        "valid_country": "ind",
+        "deprecated": false
+      },
+      {
+        "name": "Single",
+        "value": "single",
+        "valid_country": "",
+        "deprecated": false
+      }
+    ]
+  }
+}'
+
+
+
+
+
+
+
 ##  Office Location
 
 ### GET /api/v1/office_locations
