@@ -224,6 +224,27 @@ Create a new user
                     ]
                 }
             ],
+            "addresses": [
+              {
+                "line_1": "31 St, 34 West",
+                "line_2": "",
+                "line_3": "",
+                "city": "New York",
+                "state": "New York",
+                "postal_code": "10018",
+                "country": "USA",
+                "current": "true",
+                "permanent": "false",
+                "start_date": "2020-09-08",
+                "end_date": "2023-09-08",
+                "files": [
+                 {
+                   "file_name": "string", /* File Name. */
+                   "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+                  }
+                 ]
+                }
+            ],
             "position_data": {
               "job_family": "",
               "business_unit": "",
