@@ -146,15 +146,26 @@ Create a new user
             },
             "educations": [
                {
-                 "school_name": "string", /* College/ Institute/ University, Location */
-                 "degree": "string", /* Course Name / Qualification/ Program Type */
-                 "start_date": "string", /* Year Started */
-                 "end_date": "string", /* Year of Passing */
-                 "student_id": "string", /* Roll No/ Registration No/Enrollment No. */
-                 "time_type": "string", /* Mode of Qualification/(Full Time/Part Time) */
-                 "specialization": "string", /* Specialization */
-                 "graduation_date": "string", /* Graduation Date */
-                 "grade": "string", /* Grade */
+                 "degree": "string",
+                 "degree_comments": "string",
+                 "degree_major": "string",
+                 "degree_minor": "string",
+                 "degree": "string",
+                 "degree_type": "string",
+                 "from": "string",
+                 "to": "string",
+                 "geoloc": "string",
+                 "geoloc_all": "Array",
+                 "geoloc_source": "string",
+                 "id": "string",
+                 "location": "string",
+                 "normalized_gpa": "string",
+                 "origin": "string",
+                 "school": "string",
+                 "school_id": "string",
+                 "school_type": "string",
+                 "comments": "string",
+                 "current": "Boolean",
                  "address": {
                     "street": "string",
                     "city": "string",
