@@ -15,6 +15,31 @@ The offer status will always be one of these values:
 | `rescinded`        | Rescinded after being sent
 
 
+**Get Offer Status**
+
+### GET /api/v1/offer_letters/status/:id
+
+Returns the status of the offer letter
+
+**Sample response**
+```
+{
+  "data": {
+    "attributes": {
+      "offer_id": "1234",
+      "status": "accepted",
+      "decision_date": "2012-03-20",
+      "reason_type": "",
+      "comments"
+    }
+  }
+}
+```
+
+**Sample cURL request**
+
+`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/offer_letters/status/123"`
+
 ### GET /api/v1/users/:id/offer_letters
 
 Get offers for a user
