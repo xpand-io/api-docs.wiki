@@ -12,7 +12,8 @@ To create reference values
 {
   "data": {
     "attributes": {
-      "name": "marital_status",
+      "name": "Marital Status",
+      "reference_id_type": "marital_status",
       "options": [
         {
           "name": "Married",
