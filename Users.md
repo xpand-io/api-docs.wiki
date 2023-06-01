@@ -245,6 +245,18 @@ Create a new user
                  ]
                 }
             ],
+           "phone_numbers": [
+            {
+               "number": "+14044580880",
+               "type": "mobile",
+               "primary": "true"
+             },
+             {
+                "number": "+18559716364",
+                "type": "landline",
+                "primary": "false"
+              }
+            ],
             "position_data": {
               "job_family": "",
               "business_unit": "",
