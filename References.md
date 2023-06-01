@@ -1,4 +1,4 @@
-##  Reference Data
+##  References
 
 ### POST /api/v1/list_of_values_map
 To create reference values
