@@ -17,17 +17,33 @@ The offer status will always be one of these values:
 
 **Get Offer Status**
 
-### GET /api/v1/offer_letters/status/:id
+### GET /api/v1/offer_letters/status/
 
-Returns the status of the offer letter
+Returns the status of the offer letters
 
+**Sample request**
+{
+    "data": {
+        "attributes": {
+            "offer_id": ["1001", "1002"]
+            }
+       }
+}
 **Sample response**
 ```
 {
   "data": {
-    "attributes": {
-      "offer_id": "1234",
+    "attributes": [
+    {
+      "offer_id": "1001",
       "status": "accepted",
+      "decision_date": "2012-03-20",
+      "reason_type": "",
+      "comments": ""
+    },
+    {
+      "offer_id": "1002",
+      "status": "pending",
       "decision_date": "2012-03-20",
       "reason_type": "",
       "comments": ""
