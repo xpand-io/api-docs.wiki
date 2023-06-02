@@ -17,7 +17,7 @@ The offer status will always be one of these values:
 
 **Get Offer Status**
 
-### GET /api/v1/offer_letters/status/
+### GET /api/v1/offer_letters/statuses/
 
 Returns the status of the offer letters
 
