@@ -22,6 +22,7 @@ The offer status will always be one of these values:
 Returns the status of the offer letters
 
 **Sample request**
+```
 {
     "data": {
         "attributes": {
@@ -29,6 +30,7 @@ Returns the status of the offer letters
             }
        }
 }
+```
 **Sample response**
 ```
 {
