@@ -30,7 +30,7 @@ Returns the status of the offer letter
       "status": "accepted",
       "decision_date": "2012-03-20",
       "reason_type": "",
-      "comments"
+      "comments": ""
     }
   }
 }
