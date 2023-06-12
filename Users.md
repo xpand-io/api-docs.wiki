@@ -102,7 +102,7 @@ Create a new user
 | position_data      | | JSON  | JSON which holds job information, e.g. <ul></ul><li>job_profile_id (String)</li><li>business_unit (String)</li><li>department (String)</li><li>position_type (String)</li><li>pay_rate (String)</li><li>division (String)</li><li>job_title (String)</li><li>weekly_work_hours (String)</li></ul><li>job_level</li><li>cost_center_id (String)</li>| <ul><li>Missing required params: job_title, division, job_family</li><li>Job Family not found for: {:job_family=>"JOB123"}</li></ul>
 | offer_data      | | JSON  | JSON which holds offer information, e.g. <ul></ul><li>job_application_id (String)</li><li>offer_id (String)</li><li>offer_dispositioned (String)</li><li>campus (String)</li><li>compensation (String)</li><li>compensation_currency (String)</li><li>non_compete_duration (String)</li><li>supplemental_non_compete_duration (String)</li><li>flsa_status (String)</li><li>respond_by_date (String)Format: YYYY-MM-DD</li><li>attorney_only (String)</li><li>confidential (String)</li><li>regulated (String)</li><li>regulated_status (String)</li><li>smcr</li>| <ul><li>Missing required params: job_application_id, offer_id</li></ul>
 | educations | | Array | Array which holds the collection of education information, e.g. <ul><li>school_name (String)</li><li>degree (String)</li><li>start_date (String)</li><li>end_date (String)</li><li>student_id (String)</li><li>time_type (String)</li><li>specialization (String)</li><li>graduation_date (String)</li><li>grade (String)</li><li>address (JSON){street:'', city:'', state:'', postal_code:'', country:''}</li><li>files (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: school_name, student_id, degree</li><li>Invalid start date: 2020/25/01</li><li>End date cannot be a prior to start date</li></ul>
-| work_experiences| | Array | Array which holds the collection of employment information, e.g. <ul><li>canonical_id (String)</li><li>company_id (String)</li><li>current (Boolean)</li><li>description (String)</li><li>from (String)</li><li>to (String)</li><li>geoloc (String)</li><li>geoloc_all (String)</li><li>geoloc_source (String)</li><li>id (String)</li><li>location (String)</li><li>name (String)</li><li>origin (String)</li><li>title (String)</li><li>address (JSON){street:'', city:'', state:'', postal_code:'', country:''}</li><li>files (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: company_id</li><li>Invalid To date: 2020/25/01</li><li>To cannot be a prior to from date</li></ul>
+| work_experiences| | Array  | Array which holds the collection of employment information, e.g. <ul><li>employer (String)</li><li>employee_id (String)</li><li></li>start_date (String)</li><li>end_date (String)</li><li>current (Boolean)</li><li>job_title (String)</li><li>department (String)</li><li>employment_type (String)</li><li>reason_for_leaving (String)</li><li>manager_name (String)</li><li>manager_phone (String)</li><li>manager_email (String)</li><li>hr_name (String)</li><li>hr_phone (String)</li><li>hr_email (String)</li><li>address (JSON){street:'', city:'', state:'', postal_code:'', country:''}</li><li>files (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: employer, employee_id</li><li>Invalid start date: 2020/25/01</li><li>End date cannot be a prior to start date</li></ul>
 | addresses| | Array  | Array which holds the collection of address information, e.g. <ul><li>line_1 (String)</li><li>line_2 (String)</li><li>line_3 (String)</li><li>city (String)</li><li>state (String)</li><li>postal_code (String)</li><li>country (String)</li><li>current (Boolean)</li><li>permanent (Boolean)</li><li>start_date (String)</li><li>end_date (String)</li><li>files (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: line1, city, state, country</li><li>Invalid start date: 2020/25/01</li><li>End date cannot be a prior to start date</li></ul>
 | phone_numbers| | Array  | Array which holds the collection of phone information, e.g. <ul><li>number (String)(E.164 Format)</li><li>type (String)(Ex: mobile,landline,unknown)</li><li>primary (Boolean)</li></ul>| <ul><li>Missing required params: number, type, primary</li></ul>
 
@@ -172,20 +172,21 @@ Create a new user
              ],
             "work_experiences": [
                  {
-                   "canonical_id": "string",
-                   "company_id": "string",
-                   "current": "boolean",
-                   "description": "string",
-                   "from": "string",
-                   "to": "string",
-                   "geoloc": "string",
-                   "geoloc_all": "string",
-                   "geoloc_source": "string",
-                   "id": "string",
-                   "location": "string",
-                   "name": "string",
-                   "origin": "string",
-                   "title": "string",
+                   "employer": "string", /* Company Name */
+                   "employee_id": "string", /* Employee Code */
+                   "start_date": "string", /* Year Started */
+                   "end_date": "string", /* Year of Ended */
+                   "current": "string", /* Current Employer */
+                   "job_title": "string", /* Designation */
+                   "department": "string", /* Department */
+                   "employment_type": "string", /* Employment Type Regular/Contractor */
+                   "reason_for_leaving": "string", /* Reason for Leaving */
+                   "manager_name": "string", /* Manager Name */
+                   "manager_phone": "string", /* Manager Phone */
+                   "manager_email": "string", /* Manager Email */
+                   "hr_name": "string", /* HR Name */
+                   "hr_phone": "string", /* HR Phone */
+                   "hr_email": "string", /* HR Email */
                    "address": {
                      "street": "string",
                      "city": "string",
