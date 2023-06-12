@@ -146,41 +146,30 @@ Create a new user
             },
             "educations": [
                {
-                 "degree": "string",
-                 "degree_comments": "string",
-                 "degree_major": "string",
-                 "degree_minor": "string",
-                 "degree": "string",
-                 "degree_type": "string",
-                 "from": "string",
-                 "to": "string",
-                 "geoloc": "string",
-                 "geoloc_all": "Array",
-                 "geoloc_source": "string",
-                 "id": "string",
-                 "location": "string",
-                 "normalized_gpa": "string",
-                 "origin": "string",
-                 "school": "string",
-                 "school_id": "string",
-                 "school_type": "string",
-                 "comments": "string",
-                 "current": "Boolean",
+                 "school_name": "string", /* College/ Institute/ University, Location */
+                 "degree": "string", /* Course Name / Qualification/ Program Type */
+                 "start_date": "string", /* Year Started */
+                 "end_date": "string", /* Year of Passing */
+                 "student_id": "string", /* Roll No/ Registration No/Enrollment No. */
+                 "time_type": "string", /* Mode of Qualification/(Full Time/Part Time) */
+                 "specialization": "string", /* Specialization */
+                 "graduation_date": "string", /* Graduation Date */
+                 "grade": "string", /* Grade */
                  "address": {
-                    "street": "string",
-                    "city": "string",
-                    "state": "string",
-                    "postal_code": "string",
-                    "country": "string"
-                 },
+                   "street": "string",
+                   "city": "string",
+                   "state": "string",
+                   "postal_code": "string",
+                   "country": "string"
+                  },
                  "files": [
-                    {
-                      "file_name": "string", /* File Name. */
-                      "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
-                    }
+                   {
+                     "file_name": "string", /* File Name. */
+                     "file_content_base64": "string" /* Base 64 encoded string representation of the electronic file. */
+                   }
                  ]
-               }
-            ],
+                }
+             ],
             "work_experiences": [
                  {
                    "canonical_id": "string",
