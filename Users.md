@@ -153,8 +153,10 @@ Create a new user
                  "student_id": "string", /* Roll No/ Registration No/Enrollment No. */
                  "time_type": "string", /* Mode of Qualification/(Full Time/Part Time) */
                  "specialization": "string", /* Specialization */
+                 "graduated": "boolean", /* Graduated */
                  "graduation_date": "string", /* Graduation Date */
                  "grade": "string", /* Grade */
+                 "name_while_attending": "string", /* Name while attending the collage */
                  "address": {
                    "street": "string",
                    "city": "string",
