@@ -242,24 +242,6 @@ Assign an offer to a user
 
 ***
 
-### PATCH /api/v1/offer_letters/:id
-
-Update an offer
-
-**Parameters for offer object**
-
-Parameters are same as for creating an offer (`POST /user/:id/offer_letters`) with one addition
-
-| Name                      | Required | Default | Notes |
-| ----                      |   :--:   | ------- | ----- |
-| status                    |          |         | pending, pending_approval, accepted, declined, admin_rejected |
-
-
-**Notes**
-* Attempting to set an offer to `pending` status will return an error if the user already has an offer with the `pending` status.
-
-***
-
 ### DELETE /api/v1/offer_letters/:id
 
 Invalidate an offer
