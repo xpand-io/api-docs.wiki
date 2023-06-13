@@ -18,14 +18,12 @@ To create reference values
         {
           "name": "Married",
           "value": "married",
-          "valid_country": "IND",
-          "deprecated": false
+          "valid_country": "IND"
         },
         {
           "name": "Single",
           "value": "single",
-          "valid_country": "",
-          "deprecated": true
+          "valid_country": ""
         }
       ]
     }
