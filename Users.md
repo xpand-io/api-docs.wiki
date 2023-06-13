@@ -157,6 +157,9 @@ Create a new user
                  "graduation_date": "string", /* Graduation Date */
                  "grade": "string", /* Grade */
                  "name_while_attending": "string", /* Name while attending the collage */
+                 "major": "string",
+                 "minor": "string",
+                 "gpa": "float",
                  "address": {
                    "street": "string",
                    "city": "string",
