@@ -20,28 +20,22 @@ Get details for a multiple users.
   "data": [
     {
       "id": "56d0d9807661670f29080000",
-      "type": "users",
-      "attributes": {
-        "first_name": "Joe",
-        "last_name": "User",
-        "email": "joe.user@domain.com",
-        "start_date": "2012-03-20",
-        "external_ids": {
-          "ATS_ID": "123",
-          "HRIS_ID": "abc"
-        }
+      "first_name": "Joe",
+      "last_name": "User",
+      "email": "joe.user@domain.com",
+      "start_date": "2012-03-20",
+      "external_ids": {
+        "ATS_ID": "123",
+        "HRIS_ID": "abc"
       }
     }, {
       "id": "56d0d9807661670f29080001",
-      "type": "users",
-      "attributes": {
-        "first_name": "Jen",
-        "last_name": "User",
-        "email": "jen.user@domain.com",
-        "start_date": "2012-03-23"
-      }
+      "first_name": "Jen",
+      "last_name": "User",
+      "email": "jen.user@domain.com",
+      "start_date": "2012-03-23"
     }
-  }
+  ]
 }
 ```
 
