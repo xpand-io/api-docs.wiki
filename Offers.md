@@ -21,6 +21,7 @@ The offer status will always be one of these values:
 Get offers for a user
 
 Filters:
+* filters[ids] = Comma separated
 * filters[offer_ids] = Comma separated
 * filters[user_ids] = Comma separated
 * filters[statuses] = Comma separated
