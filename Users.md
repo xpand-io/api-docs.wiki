@@ -268,24 +268,7 @@ Create a new user
               "job_title": "",
               "job_level": "",
               "cost_center_id": ""
-             },
-            "offer_data": {
-               "job_application_id": "",
-               "offer_id": "",
-               "offer_dispositioned": "",
-               "campus": "",
-               "compensation": "",
-               "compensation_currency": "",
-               "non_compete_duration": "",
-               "supplemental_non_compete_duration": "",
-               "flsa_status": "",
-               "respond_by_date": "",
-               "attorney_only": false,
-               "confidential": false,
-               "smcr": true,
-               "regulated": "",
-               "regulated_status": ""
-            }
+             }
         }
     }
 }
