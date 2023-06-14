@@ -71,7 +71,23 @@ Assign an offer to a user
 | currency                             | required |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
-| base_salary                          | required |         | integer 
+| flsa_status                          |          |         |       |
+| respond_by_date                      |          |         | format: YYYY-MM-DD
+| attorney_only                        |          |         | true or false
+| confidential                         |          |         | true or false
+| confidential                         |          |         | true or false
+| regulated                            |          |         |       |
+| regulated_status                     |          |         |       |
+| smcr                                 |          |         | true or false
+| job_profile_id                       |          |         |       |
+| business_unit_id                     |          |         |       |
+| department_code                      |          |         |       |
+| position_type                        |          |         |       |
+| pay_rate                             |          |         |       |
+| job_title                            |          |         |       |
+| job_level                            |          |         |       |
+| cost_center_id                       |          |         |       |
+| base_salary                          |          |         | integer 
 | target_salary                        |          |         | integer
 | max_salary                           |          |         | integer
 | rsu                                  |          |         | integer
@@ -100,11 +116,10 @@ Assign an offer to a user
 | application_id
 | requisition_id
 | candidate_id
-| cost_center_id
 | time_type                            |          | Full Time | "Full Time" or "Part Time"
 | employee_type
 | job_code
-| job_level
+
 
 **Notes**
 * An offer can only be created if there is a offer package available for the user. If none can be found, an error will be returned
