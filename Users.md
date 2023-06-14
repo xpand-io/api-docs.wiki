@@ -91,6 +91,7 @@ Create a new user
 | employee_type     | required for offer_accepted candidates | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed employee type values.                            | <ul><li>Missing required params:  employee_type</li></ul>
 | candidate_status  | | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for allowed candidate status values. | <ul><li>Missing required params:  candidate_status</li></ul>
 | legal_entity      |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing legal entity values.
+| cost_center_id    |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing cost center values.
 | blocked           |          | Boolean| Disable or enable a user account in Xpand.                             | <ul><li>Blocked can only be true or false</li></ul>
 | reason_blocked    |          | String | A brief description of why the user why the user account is being disabled in Xpand
 | ats_id        | required | String | This is the unique id of the Applicant Tracking System (ATS) | <ul><li>Missing required params:  ats_id</li></ul>
