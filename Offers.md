@@ -110,4 +110,4 @@ Assign an offer to a user
 Invalidate an offer
 
 **Notes** 
-* This does not delete the offer, but marks it as "rescinded". It will still show up in requests for `GET /user/:id/offer_letters`
+* This does not delete the offer, but marks it as "rescinded". It will still show up in requests for `GET /api/v1/offer_letters`
