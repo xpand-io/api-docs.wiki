@@ -87,6 +87,9 @@ Assign an offer to a user
 | job_title                            |          |         |       |
 | job_level                            |          |         |       |
 | cost_center_id                       |          |         |       |
+| time_type                            |          | Full Time | "Full Time" or "Part Time"
+| employee_type                        |          |         |       |
+| job_code                             |          |         |       |
 | base_salary                          |          |         | integer 
 | target_salary                        |          |         | integer
 | max_salary                           |          |         | integer
@@ -112,9 +115,6 @@ Assign an offer to a user
 | is_temp_conversion                   |          |         | true or false
 | requisition_id
 | candidate_id
-| time_type                            |          | Full Time | "Full Time" or "Part Time"
-| employee_type
-| job_code
 
 
 **Notes**
