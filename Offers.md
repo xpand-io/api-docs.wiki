@@ -100,8 +100,8 @@ Assign an offer to a user
 | job_level
 
 **Notes**
-* An offer can only be created if there is a letter template available for the user. If none can be found, an error will be returned
-* The new offer will have a status of `pending_approval`
+* An offer can only be created if there is a offer package available for the user. If none can be found, an error will be returned
+* The new offer will have a status of `pending_initiation`
 
 ***
 
