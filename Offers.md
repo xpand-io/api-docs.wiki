@@ -76,7 +76,6 @@ Assign an offer to a user
 | respond_by_date                      |          |         | format: YYYY-MM-DD
 | attorney_only                        |          |         | true or false
 | confidential                         |          |         | true or false
-| confidential                         |          |         | true or false
 | regulated                            |          |         |       |
 | regulated_status                     |          |         |       |
 | smcr                                 |          |         | true or false
