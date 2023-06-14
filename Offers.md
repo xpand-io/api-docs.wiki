@@ -32,31 +32,20 @@ Filters:
   "data": [
     {
       "id": "56d0d9807661670f29080000",
+      "user_id": "571a69f669702d445f000000",
       "status": "pending_approval",
       "job_title": "Steamboat Captain",
       "base_salary": "45000",
       "currency": "USD",
-      "relocation": false,
-      "user": {
-        "id": "571a69f669702d445f000000",
-        "type": "users"
-      }
+      ...
     }, {
       "id": "56d0d9807661670f29080001",
+      "user_id": "573fb8527427907084000047",
       "status": "candidate_pending",
       "job_title": "Rodeo Clown",
       "base_salary": "45000",
       "currency": "USD",
-      "relocation: true,
-      "user": {
-        "id": "571a69f669702d445f000000",
-        "type": "users"
-      },
-      "hiring_manager": {
-        "id": "573fb8527427907084000047",
-        "external_ids": { "workday": "123" },
-        "type": "users"
-      }
+      ...
     }  
   ]
 }
