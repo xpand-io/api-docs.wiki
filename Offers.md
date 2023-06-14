@@ -107,7 +107,6 @@ Assign an offer to a user
 | urgent                               |          | false
 | notes                                |          | 
 | expiration_date                      |          |         | format: YYYY-MM-DD
-| office_location_id                   |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | hire_type
 | is_exempt                            |          |         | true or false
 | is_temp_conversion                   |          |         | true or false
