@@ -60,42 +60,49 @@ Assign an offer to a user
 
 **Parameters for offer object**
 
-| Name                      | Required | Default | Notes |
-| ----                      |   :--:   | ------- | ----- |
-| user_id.                  | required |         |       |
-| job_title                 | required
-| currency                  | required |         | ISO 4217 currency code (USD, CNY, etc)
-| base_salary               | required |         | integer 
-| target_salary             |          |         | integer
-| max_salary                |          |         | integer
-| rsu                       |          |         | integer
-| annual_bonus_percent      |          |         | integer
-| signing_bonus_amount      |          |         | integer
-| commission_amount         |          |         | integer
-| car_allowance             |          |         | integer
-| relocation                |          | false   | true or false
-| relocation_flex_allowance |          |         | integer
-| work_from_home            |          | false   | true or false
-| immigration               |          | false   | true or false
+| Name                                 | Required | Default | Notes |
+| ----                                 |   :--:   | ------- | ----- |
+| user_id                              | required |         |       |
+| job_application_id                   | required |         |       |
+| offer_id                             | required |         |       |
+| offer_dispositioned                  |          |         |       |
+| campus                               |          |         |       |
+| compensation                         |          |         |       |
+| currency                             | required |         | ISO 4217 currency code (USD, CNY, etc)
+| campus                               |          |         |       |
+| supplemental_non_compete_duration    |          |         |       |
+
+| base_salary                          | required |         | integer 
+| target_salary                        |          |         | integer
+| max_salary                           |          |         | integer
+| rsu                                  |          |         | integer
+| annual_bonus_percent                 |          |         | integer
+| signing_bonus_amount                 |          |         | integer
+| commission_amount                    |          |         | integer
+| car_allowance                        |          |         | integer
+| relocation                           |          | false   | true or false
+| relocation_flex_allowance            |          |         | integer
+| work_from_home                       |          | false   | true or false
+| immigration                          |          | false   | true or false
 | visa_sponsorship_notes
-| start_date                |          |         | format: YYYY-MM-DD
-| end_date                  |          |         | format: YYYY-MM-DD
-| induction_date            |          |         | format: YYYY-MM-DD
-| induction_location_id     |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
-| urgent                    |          | false
-| notes                     |          | 
-| expiration_date           |          |         | format: YYYY-MM-DD
+| start_date                           |          |         | format: YYYY-MM-DD
+| end_date                             |          |         | format: YYYY-MM-DD
+| induction_date                       |          |         | format: YYYY-MM-DD
+| induction_location_id                |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| urgent                               |          | false
+| notes                                |          | 
+| expiration_date                      |          |         | format: YYYY-MM-DD
 | hiring_manager_email
 | recruiter_email
-| office_location_id        |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| office_location_id                   |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | hire_type
-| is_exempt                 |          |         | true or false
-| is_temp_conversion        |          |         | true or false
+| is_exempt                            |          |         | true or false
+| is_temp_conversion                   |          |         | true or false
 | application_id
 | requisition_id
 | candidate_id
 | cost_center_id
-| time_type                 |          | Full Time | "Full Time" or "Part Time"
+| time_type                            |          | Full Time | "Full Time" or "Part Time"
 | employee_type
 | job_code
 | job_level
