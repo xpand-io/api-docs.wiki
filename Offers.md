@@ -70,6 +70,7 @@ Assign an offer to a user
 | compensation                         |          |         |       |
 | currency                             | required |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
+| non_compete_duration                 |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
 | flsa_status                          |          |         |       |
 | respond_by_date                      |          |         | format: YYYY-MM-DD
