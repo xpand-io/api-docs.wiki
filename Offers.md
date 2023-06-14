@@ -71,7 +71,6 @@ Assign an offer to a user
 | currency                             | required |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
-
 | base_salary                          | required |         | integer 
 | target_salary                        |          |         | integer
 | max_salary                           |          |         | integer
