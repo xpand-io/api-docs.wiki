@@ -14,53 +14,14 @@ The offer status will always be one of these values:
 | `declined`         | Declined by the candidate
 | `rescinded`        | Rescinded after being sent
 
-
-**Get Offer Status**
-
-### GET /api/v1/offer_letters/statuses/
-
-Returns the status of the offer letters
-
-**Sample request**
-```
-{
-    "data": {
-        "attributes": {
-            "offer_id": ["1001", "1002"]
-            }
-       }
-}
-```
-**Sample response**
-```
-{
-  "data": {
-    "attributes": [
-    {
-      "offer_id": "1001",
-      "status": "accepted",
-      "decision_date": "2012-03-20",
-      "reason_type": "",
-      "comments": ""
-    },
-    {
-      "offer_id": "1002",
-      "status": "pending",
-      "decision_date": "2012-03-20",
-      "reason_type": "",
-      "comments": ""
-    }
-  }
-}
-```
-
-**Sample cURL request**
-
-`curl -i -H "Authorization: Token YOUR_API_KEY" -H "Content-Type: application/json" -X GET "https://subdomain.xpand.io/api/v1/offer_letters/status/123"`
-
-### GET /api/v1/users/:id/offer_letters
+### GET /api/v1/offer_letters
 
 Get offers for a user
+
+Filters:
+* offer_ids = Comma seperated
+* user_ids = Comma seperated
+
 
 **Sample response**
 ```
@@ -115,83 +76,7 @@ Get offers for a user
 
 ***
 
-### GET /api/v1/offer_letters/:id(s)
-
-Get details for one or more offers
-
-To retrieve multiple offers, pass ids as comma separated list, for example:
-
-`GET /offer_letters/56d0d9807661670f29080000,56fad16469702d63ce000000`
-
-**Sample response (single)**
-```
-{
-  "data": {
-    "id": "56d0d9807661670f29080000",
-    "type": "offer_letters",
-    "attributes": {
-      "job_title": "Steamboat Captain",
-      "base_salary": "45000",
-      "currency": "USD"
-    },
-      "relationships": {
-        "user": {
-          "data": {
-            "id": "571a69f669702d445f000000",
-            "type": "users"
-          }
-        }
-      }
-  }
-}
-```
-
-**Sample response (multiple)**
-```
-{
-  "data": [
-    {
-      "id": "56d0d9807661670f29080000",
-      "type": "offer_letters",
-      "attributes": {
-        "job_title": "Steamboat Captain",
-        "base_salary": "45000",
-        "currency": "USD",
-        "relocation": false
-      },
-      "relationships": {
-        "user": {
-          "data": {
-            "id": "571a69f669702d445f000000",
-            "type": "users"
-          }
-        }
-      }
-    }, {
-      "id": "56d0d9807661670f29080001",
-      "type": "offer_letters",
-      "attributes": {
-        "job_title": "Rodeo Clown",
-        "base_salary": "45000",
-        "currency": "USD",
-        "relocation: true
-      },
-      "relationships": {
-        "user": {
-          "data": {
-            "id": "571a69f669702d445f000000",
-            "type": "users"
-          }
-        }
-      }
-    }  
-  ]
-}
-```
-
-***
-
-### POST /api/v1/users/:id/offer_letters
+### POST /api/v1/offer_letters
 
 Assign an offer to a user
 
@@ -199,6 +84,7 @@ Assign an offer to a user
 
 | Name                      | Required | Default | Notes |
 | ----                      |   :--:   | ------- | ----- |
+| user_id.                  | required |         |       |
 | job_title                 | required
 | currency                  | required |         | ISO 4217 currency code (USD, CNY, etc)
 | base_salary               | required |         | integer 
