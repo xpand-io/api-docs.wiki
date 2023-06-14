@@ -1,17 +1,17 @@
 ##  References
 
-### POST /api/v1/list_of_values_map
+### POST /api/v1/references
 To create reference values
 
 **Sample requests**
 
-`POST https://domain-staging.xpand.io/api/v1/list_of_values_map`
+`POST https://domain-staging.xpand.io/api/v1/references`
 
 **Sample response**
 ```
 {
-  "data": {
-    "attributes": {
+  "data": [
+    {
       "name": "Marital Status",
       "reference_id_type": "marital_status",
       "options": [
@@ -29,7 +29,7 @@ To create reference values
         }
       ]
     }
-  }
+  ]
 }
 ```
 
