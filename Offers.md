@@ -16,7 +16,7 @@ The offer status will always be one of these values:
 | `rescinded`        | Offer rescinded (no longer valid)
 | `voided` | Offer voided (superseded by other offer)
 
-### GET /api/v1/offer_letters
+### GET /api/v2/offer_letters
 
 Get offers for a user
 
@@ -54,7 +54,7 @@ Filters:
 
 ***
 
-### POST /api/v1/offer_letters
+### POST /api/v2/offer_letters
 
 Assign an offer to a user
 
@@ -106,7 +106,7 @@ Assign an offer to a user
 
 ***
 
-### DELETE /api/v1/offer_letters/:id
+### DELETE /api/v2/offer_letters/:id
 
 Invalidate an offer
 
