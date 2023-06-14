@@ -21,8 +21,9 @@ The offer status will always be one of these values:
 Get offers for a user
 
 Filters:
-* offer_ids = Comma seperated
-* user_ids = Comma seperated
+* offer_ids = Comma separated
+* user_ids = Comma separated
+* statuses = Comma separated
 
 
 **Sample response**
@@ -31,45 +32,30 @@ Filters:
   "data": [
     {
       "id": "56d0d9807661670f29080000",
-      "type": "offer_letters",
-      "attributes": {
-        "status": "pending",
-        "job_title": "Steamboat Captain",
-        "base_salary": "45000",
-        "currency": "USD",
-        "relocation": false
-      },
-      "relationships": {
-        "user": {
-          "data": {
-            "id": "571a69f669702d445f000000",
-            "type": "users"
-          }
-        }
+      "status": "pending_approval",
+      "job_title": "Steamboat Captain",
+      "base_salary": "45000",
+      "currency": "USD",
+      "relocation": false,
+      "user": {
+        "id": "571a69f669702d445f000000",
+        "type": "users"
       }
     }, {
       "id": "56d0d9807661670f29080001",
-      "type": "offer_letters",
-      "attributes": {
-        "job_title": "Rodeo Clown",
-        "base_salary": "45000",
-        "currency": "USD",
-        "relocation: true
+      "status": "candidate_pending",
+      "job_title": "Rodeo Clown",
+      "base_salary": "45000",
+      "currency": "USD",
+      "relocation: true,
+      "user": {
+        "id": "571a69f669702d445f000000",
+        "type": "users"
       },
-      "relationships": {
-        "user": {
-          "data": {
-            "id": "571a69f669702d445f000000",
-            "type": "users"
-          }
-        },
-        "hiring_manager": {
-          "data": {
-            "id": "573fb8527427907084000047",
-            "external_ids": { "workday": "123" },
-            "type": "users"
-          }
-        }
+      "hiring_manager": {
+        "id": "573fb8527427907084000047",
+        "external_ids": { "workday": "123" },
+        "type": "users"
       }
     }  
   ]
