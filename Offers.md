@@ -5,14 +5,16 @@
 The offer status will always be one of these values:
 
 | Value              | Meaning
-| -----              | -------
+| -----               | -------
+| `pending_initiation` | Waiting to be submitted for approval
 | `pending_approval` | Waiting to be approved by admins
-| `approved`         | Approved and waiting to be sent by an admin
+| `admin_approved`         | Approved and waiting to be sent by an admin
 | `admin_rejected`   | Rejected by an admin before being sent
-| `pending`          | Pending the candidate's decision
-| `accepted`         | Accepted by the candidate
-| `declined`         | Declined by the candidate
-| `rescinded`        | Rescinded after being sent
+| `candidate_pending`          | Pending candidate's decision
+| `candidate_accepted`         | Offer accepted by the candidate
+| `candidate_declined`         | Offer declined by the candidate
+| `rescinded`        | Offer rescinded (no longer valid)
+| `voided` | Offer voided (superseded by other offer)
 
 ### GET /api/v1/offer_letters
 
