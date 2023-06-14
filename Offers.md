@@ -110,7 +110,6 @@ Assign an offer to a user
 | hire_type
 | is_exempt                            |          |         | true or false
 | is_temp_conversion                   |          |         | true or false
-| application_id
 | requisition_id
 | candidate_id
 | time_type                            |          | Full Time | "Full Time" or "Part Time"
