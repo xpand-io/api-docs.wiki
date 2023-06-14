@@ -28,6 +28,9 @@ To create reference values
           "deprecated": true
         }
       ]
+    },
+    {
+      ...
     }
   ]
 }
