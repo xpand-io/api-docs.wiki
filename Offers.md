@@ -68,7 +68,9 @@ Assign an offer to a user
 | offer_dispositioned                  |          |         |       |
 | campus                               |          |         |       |
 | compensation                         |          |         |       |
-| currency                             | required |         | ISO 4217 currency code (USD, CNY, etc)
+| start_date                           | required |         | format: YYYY-MM-DD
+| office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
 | non_compete_duration                 |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
@@ -103,11 +105,9 @@ Assign an offer to a user
 | work_from_home                       |          | false   | true or false
 | immigration                          |          | false   | true or false
 | visa_sponsorship_notes
-| start_date                           |          |         | format: YYYY-MM-DD
 | end_date                             |          |         | format: YYYY-MM-DD
 | induction_date                       |          |         | format: YYYY-MM-DD
 | induction_location_id                |          |         | `{ "external_key" : "[EXTERNAL ID]" }`
-| office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | urgent                               |          | false
 | notes                                |          | 
 | expiration_date                      |          |         | format: YYYY-MM-DD
