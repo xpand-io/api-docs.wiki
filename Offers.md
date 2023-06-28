@@ -70,6 +70,7 @@ Assign an offer to a user
 | compensation                         |          |         |       |
 | start_date                           | required |         | format: YYYY-MM-DD
 | office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| legal_entity                         | required |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
 | non_compete_duration                 |          |         |       |
