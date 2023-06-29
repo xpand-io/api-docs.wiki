@@ -18,7 +18,7 @@ The offer status will always be one of these values:
 
 ### GET /api/v1/offer_letters
 
-Get offers for a user
+Get offers for a user, the filters are required to get the offer information and can be done by using the below.
 
 Filters:
 * filters[ids] = Comma separated
