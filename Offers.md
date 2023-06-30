@@ -70,6 +70,7 @@ Assign an offer to a user
 | compensation                         |          |         |       |
 | start_date                           | required |         | format: YYYY-MM-DD
 | office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| job_title                            | required |         |       |
 | legal_entity                         |          |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
@@ -87,7 +88,6 @@ Assign an offer to a user
 | department_code                      |          |         |       |
 | position_type                        |          |         |       |
 | pay_rate                             |          |         |       |
-| job_title                            |          |         |       |
 | job_level                            |          |         |       |
 | cost_center_id                       |          |         |       |
 | time_type                            |          | Full Time | "Full Time" or "Part Time"
