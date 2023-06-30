@@ -74,6 +74,7 @@ Assign an offer to a user
 | legal_entity                         |          |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
+| relocation_type                      |          |         |       |
 | non_compete_duration                 |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
 | flsa_status                          |          |         |       |
