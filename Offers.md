@@ -65,11 +65,11 @@ Assign an offer to a user
 | user_id                              | required |         |       |
 | job_application_id                   | required |         |       |
 | offer_id                             | required |         |       |
+| office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
+| job_title                            | required |         |       |
 | offer_dispositioned                  |          |         |       |
 | campus                               |          |         |       |
 | compensation                         |          |         |       |
-| office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
-| job_title                            | required |         |       |
 | start_date                           |          |         | format: YYYY-MM-DD
 | legal_entity                         |          |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
