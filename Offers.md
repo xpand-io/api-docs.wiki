@@ -68,9 +68,9 @@ Assign an offer to a user
 | offer_dispositioned                  |          |         |       |
 | campus                               |          |         |       |
 | compensation                         |          |         |       |
-| start_date                           | required |         | format: YYYY-MM-DD
 | office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | job_title                            | required |         |       |
+| start_date                           |          |         | format: YYYY-MM-DD
 | legal_entity                         |          |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
 | campus                               |          |         |       |
