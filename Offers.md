@@ -115,6 +115,16 @@ Assign an offer to a user
 | expiration_date                      |          |         | format: YYYY-MM-DD
 | hire_type
 | is_exempt                            |          |         | true or false
+| documents                            |          |         | [ document_type (String)(Ex: offer_letter,resume,others)document_number (String)
+document_title (String)
+document_description (String)
+issuer (String)
+issuer_city (String)
+issuer_state (String)
+issuer_country (String)
+issued_date (String)
+expiry_date (String)
+attachments (Array) [{file_name:'', file_content_base64:''}]
 
 **Notes**
 * An offer can only be created if there is a offer package available for the user. If none can be found, an error will be returned
