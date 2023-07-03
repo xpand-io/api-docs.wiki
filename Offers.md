@@ -115,10 +115,7 @@ Assign an offer to a user
 | expiration_date                      |          |         | format: YYYY-MM-DD
 | hire_type
 | is_exempt                            |          |         | true or false
-| documents 
-  [ { document_type (String)(Ex: offer_letter,resume,others)
-      document_number (String)
-     }]                                |          |         | 
+| documents[{ document_type, document_number}]                            |          |         | 
 
 **Notes**
 * An offer can only be created if there is a offer package available for the user. If none can be found, an error will be returned
