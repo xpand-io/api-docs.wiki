@@ -213,6 +213,7 @@ Create a new user
                     "document_type": "string", /* Type of document for the case eg. Passport, Driving Licence. Visa */
                     "document_number": "string", /* Identification number for the document eg. Passport number for a Passport. */
                     "document_title": "string", /* Title of the document. */
+                    "document_position": "string", /* The order to be displayed to candidates. */
                     "document_description": "string", /* Description of the document. */
                     "issuer": "string", /* Issuing authority for the document. */
                     "issuer_city": "string", /* City which is the issuing authority of the document. */
