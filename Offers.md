@@ -73,7 +73,6 @@ Assign an offer to a user
 | start_date                           |          |         | format: YYYY-MM-DD
 | legal_entity                         |          |         |       |
 | currency                             |          |         | ISO 4217 currency code (USD, CNY, etc)
-| campus                               |          |         |       |
 | relocation_type                      |          |         |       |
 | non_compete_duration                 |          |         |       |
 | supplemental_non_compete_duration    |          |         |       |
