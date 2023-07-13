@@ -67,7 +67,6 @@ Assign an offer to a user
 | offer_id                             | required |         |       |
 | office_location_id                   | required |         | `{ "external_key" : "[EXTERNAL ID]" }`
 | job_title                            | required |         |       |
-| offer_dispositioned                  |          |         |       |
 | campus                               |          |         |       |
 | compensation                         |          |         |       |
 | start_date                           |          |         | format: YYYY-MM-DD
