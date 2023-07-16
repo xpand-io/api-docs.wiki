@@ -114,10 +114,11 @@ Assign an offer to a user
 | hire_type
 | is_exempt                            |          |         | true or false
 | relocation_program                   |          |         | 
+| deferred_eligible                    |          |         | true or false
 | documents[{ document_type, document_number, document_title, document_position, document_description, issuer, issuer_city, issuer_state, issuer_country issued_date, expiry_date, attachments (Array) [{file_name:'', file_content_base64:''}]}]|          |         | 
 
 **Notes**
-* An offer can only be created if there is a offer package available for the user. If none can be found, an error will be returned
+* An offer can only be created if there is an offer package available for the user. If none can be found, an error will be returned
 * The new offer will have a status of `pending_initiation`
 
 ***
