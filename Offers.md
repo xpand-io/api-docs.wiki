@@ -129,3 +129,24 @@ Invalidate an offer
 
 **Notes** 
 * This does not delete the offer, but marks it as "rescinded". It will still show up in requests for `GET /api/v1/offer_letters`
+
+### PATCH /api/v1/offer_letters/rescind
+
+Invalidate an offer by using the below parameters.
+
+Filters:
+* filters[ids] = Comma separated
+* filters[offer_ids] = Comma separated
+* filters[job_application_ids] = Comma separated
+
+
+**Sample request**
+```
+{
+  "filters": {
+    "offer_ids": "O3112-003"
+  }
+}
+```
+
+***
