@@ -115,6 +115,7 @@ Assign an offer to a user
 | is_exempt                            |          |         | true or false
 | relocation_program                   |          |         | 
 | deferred_eligible                    |          |         | true or false
+| recruiter_ids     | | JSON   | JSON where key is name of external service, e.g. `{:recruiter=>{"HRIS_SYS"=>"12345"}, recruiting_manager=>{"HRIS_SYS"=>"56789"}}` (There must be a recruiter in Xpand or HRIS_SYS(Ex: workday) with a matching employee id) | <ul><li>Missing required params:  recruiter</li> <li>Missing required params: recruiting_coordinator</li> <li>Recruiter not found with ID: {:recruiter=>{"HRIS_SYS"=>"12345"}}</li></ul>
 | documents[{ document_type, document_number, document_title, document_position, document_description, issuer, issuer_city, issuer_state, issuer_country issued_date, expiry_date, attachments (Array) [{file_name:'', file_content_base64:''}]}]|          |         | 
 
 **Notes**
