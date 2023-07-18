@@ -99,7 +99,7 @@ Create a new user
 | hris_id        | | String | This is the employee id of the Human Resource Information Systems (HRIS) | <ul><li>Missing required params:  hris_id</li></ul>
 | office_location_id| required | JSON   | JSON where key is name of external service, e.g. `{"HRIS_ID": "NEWYORK". There must be an office location in Xpand with a matching employee id. See reference values [here](https://github.com/xpand-io/api-docs/wiki/Reference-Data) for existing office location external ids | <ul><li>Missing required params:  office_location_id, Office location not found with ID: {"HRIS_ID"=>"54321"}</li> <li>Office location not found for: {:office_location_id=>\"111\"}</li></ul>
 | recruiter_ids     | | JSON   | JSON where key is name of external service, e.g. `{:recruiter=>{"HRIS_SYS"=>"12345"}, recruiting_manager=>{"HRIS_SYS"=>"56789"}}` (There must be a recruiter in Xpand or HRIS_SYS(Ex: workday) with a matching employee id) | <ul><li>Missing required params:  recruiter</li> <li>Missing required params: recruiting_coordinator</li> <li>Recruiter not found with ID: {:recruiter=>{"HRIS_SYS"=>"12345"}}</li></ul>
-| manager_id     | optional | JSON   | JSON where key is name of external service, e.g. `{"HRIS_SYS": "123456"}` (There must be a manager in Xpand or HRIS with a matching employee id) | <ul><li>Manager not found with ID: #{HRIS_ID}</li></ul>
+| user_manager_ids     | | JSON   | JSON where key is name of external service, e.g. `{:manager=>{"HRIS_SYS"=>"12345"}, direct_manager=>{"HRIS_SYS"=>"56789"}}` (There must be a manager in Xpand or HRIS_SYS(Ex: workday) with a matching employee id) | <ul><li>Missing required params:  manager</li> <li>Missing required params: direct_manager</li> <li>Manager not found with ID: {:recruiter=>{"HRIS_SYS"=>"12345"}}</li></ul>
 | documents      | | Array  | Array which holds the collection of document information, e.g. <ul><li>document_type (String)(Ex: offer_letter,resume,others)</li><li>document_number (String)</li><li></li>document_title (String)</li><li>document_position (Integer)</li><li>document_description (String)</li><li>issuer (String)</li><li>issuer_city (String)</li><li>issuer_state (String)</li><li>issuer_country (String)</li><li>issued_date (String)</li><li>expiry_date (String)</li><li>attachments (Array) [{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: document_type</li><li>Invalid issue date: 2020/25/01</li><li>Expiry date cannot be a past date</li><li>Invalid document_type: Doc</li></ul>
 | educations | | Array | Array which holds the collection of education information, e.g. <ul><li>school_name (String)</li><li>degree (String)</li><li>start_date (String)</li><li>end_date (String)</li><li>student_id (String)</li><li>time_type (String)</li><li>major (String)</li><li>minor (String)</li><li>gpa (Float)</li><li>specialization (String)</li><li>graduated (Boolean)</li><li>graduation_date (String)</li><li>grade (String)</li><li>name_while_attending (String)</li><li>address (JSON){street:'', city:'', state:'', postal_code:'', country:''}</li><li>attachments (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: school_name, student_id, degree</li><li>Invalid start date: 2020/25/01</li><li>End date cannot be a prior to start date</li></ul>
 | work_experiences| | Array  | Array which holds the collection of employment information, e.g. <ul><li>employer (String)</li><li>employee_id (String)</li><li></li>start_date (String)</li><li>end_date (String)</li><li>current (Boolean)</li><li>job_title (String)</li><li>department (String)</li><li>employment_type (String)</li><li>reason_for_leaving (String)</li><li>salary (String)</li><li>manager_name (String)</li><li>manager_phone (String)</li><li>manager_email (String)</li><li>hr_name (String)</li><li>hr_phone (String)</li><li>hr_email (String)</li><li>address (JSON){street:'', city:'', state:'', postal_code:'', country:''}</li><li>attachments (Array)[{file_name:'', file_content_base64:''}]</li></ul>| <ul><li>Missing required params: employer, employee_id</li><li>Invalid start date: 2020/25/01</li><li>End date cannot be a prior to start date</li></ul>
@@ -141,8 +141,10 @@ Create a new user
                     "HRIS_SYS":"87654"
                 }
             },
-            "manager_id": {
-                "HRIS_ID": "45678"
+            "user_manager_ids": {
+                "direct_manager": {
+                    "HRIS_SYS":"87654"
+                }
             },
             "educations": [
                {
@@ -304,7 +306,7 @@ Create a new user
         "relocation_type": "none",
         "legal_entity": "LE1",
         "recruiter_ids": {},
-        "manager_id": {}
+        "user_manager_ids": {}
     }
   }
 }
@@ -332,7 +334,7 @@ curl -v -X POST https://domain-staging.xpand.io/api/v1/users -H "Content-Type: a
       "recruiting_coordinator": {"HRIS_SYS": "018004"}
       "recruiting_manager": {"HRIS_SYS": "018004"}
     }, 
-    "manager_id": {"HRIS_ID": "012599"}, 
+    "manager_id": "direct_manager": {"HRIS_SYS": "012599"}, 
     "employee_type": "Regular", 
     "blocked": false}
   }
