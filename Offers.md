@@ -13,8 +13,7 @@ The offer status will always be one of these values:
 | `candidate_pending`          | Pending candidate's decision
 | `candidate_accepted`         | Offer accepted by the candidate
 | `candidate_declined`         | Offer declined by the candidate
-| `rescinded`        | Offer rescinded (no longer valid)
-| `voided` | Offer voided (superseded by other offer)
+| `admin_rescinded`        | Offer rescinded
 
 ### GET /api/v1/offer_letters
 
