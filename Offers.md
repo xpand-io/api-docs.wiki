@@ -115,7 +115,7 @@ Assign an offer to a user
 | relocation_program                   |          |         | 
 | deferred_eligible                    |          |         | true or false
 | overtime_rate                        |          |         | integer
-| overtime_rate_1                      |          |         | integer
+| doubletime_rate                      |          |         | integer
 | recruiter_ids     | | JSON   | JSON where key is name of external service, e.g. `{:recruiter=>{"HRIS_SYS"=>"12345"}, recruiting_manager=>{"HRIS_SYS"=>"56789"}}` There must be a recruiter in Xpand or HRIS_SYS(Ex: workday) with a matching employee id.
 | manager_ids     | | JSON   | JSON where key is name of external service, e.g. `{:direct_manager=>{"HRIS_SYS"=>"12345"}, hiring_manager=>{"HRIS_SYS"=>"56789"}}` There must be a manager in Xpand or HRIS_SYS(Ex: workday) with a matching employee id.
 | documents[{ document_type, document_number, document_title, document_position, document_description, issuer, issuer_city, issuer_state, issuer_country issued_date, expiry_date, attachments (Array) [{file_name:'', file_content_base64:''}]}]|          |         | 
