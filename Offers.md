@@ -57,7 +57,7 @@ Filters:
 
 Assign an offer to a user
 
-**Note**: An offer letter update cannot be updated once the candidate accepts the offer.
+**Validation**: An offer letter update cannot be updated once the candidate accepts the offer.
 
 **Parameters for offer object**
 
