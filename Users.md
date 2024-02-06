@@ -91,7 +91,7 @@ Create a new user
 | legal_last_name       |          | String | Must not contain numbers or any of the following special characters !@#$%^&*() | <ul><li>Legal last name has invalid characters</li></ul>
 | start_date        | required | String | Format: YYYY-MM-DD. Can be present, or future dates only.   | <ul><li>Missing required params:  start_date</li> <li>Invalid start date: 2020/25/01</li><li>Start date cannot be a past date</li></ul>                  
 | employee_type     | required for offer_accepted candidates | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/References) for allowed employee type values.                            | <ul><li>Missing required params:  employee_type</li></ul>
-| candidate_status  | | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/References) for allowed candidate status values. | <ul><li>Missing required params:  candidate_status</li></ul>
+| candidate_status  | required | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/References) for allowed candidate status values. | <ul><li>Missing required params:  candidate_status</li></ul>
 | legal_entity      |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/References) for existing legal entity values.
 | cost_center_id    |          | String | See reference values [here](https://github.com/xpand-io/api-docs/wiki/References) for existing cost center values.
 | relocation_type   |          | String |
